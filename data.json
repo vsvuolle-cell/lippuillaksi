@@ -1,7 +1,7 @@
 {
-"updated": "2026-11-28T14:17+02:00",
-"from": "2026-11-28",
-"to": "2026-12-04",
+"updated": "2026-11-29T14:32+02:00",
+"from": "2026-11-29",
+"to": "2026-12-05",
 "productions": {
 "suomen-kansallisteat-lady-t": {
 "theatre": "Suomen Kansallisteatteri",
@@ -12,7 +12,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Esityksessä käsitellään Britannian entisen pääministeri Margaret Thatcherin ja hotellityöläinen Linda Elliottin kohtaamista, kun muistisairauden kurittama Thatcher asuu Lontoon hotellissa. Näytelmä pohtii poliittisten päätösten vaikutusta yksittäisten ihmisten elämään.",
 "dv": 2
@@ -29,20 +29,6 @@
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
-"dv": 2
-},
-"suomen-kansallisteat-taru-hohtavasta-helmesta": {
-"theatre": "Suomen Kansallisteatteri",
-"city": "Helsinki",
-"stage": "Suuri näyttämö",
-"title": "Taru hohtavasta helmestä",
-"genre": "Lapsille",
-"dur": 135,
-"inter": true,
-"lang": "suomi",
-"subs": null,
-"page": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta",
-"desc": "Aili Somersalon teokseen perustuva esitys Mestaritontun seikkailuista, joka täyttää näyttämön mielikuvituksen ja teatterin taialla. Esitys sopii erityisesti yli 6-vuotiaille lapsille.",
 "dv": 2
 },
 "suomen-kansallisteat-toinen-tasavalta": {
@@ -185,20 +171,6 @@
 "desc": "Historiallinen opastettu kierros Svenska Teatterissa, jossa näyttelijä Simon Häger esittää kirjailija Zacharias Topeliusta ja johdattaa yleisöä teatterin värikästä menneisyyttä ja 1860-luvun tapahtumia läpi.",
 "dv": 2
 },
-"ryhmateatteri-aitisi-klytaimestra": {
-"theatre": "Ryhmäteatteri",
-"city": "Helsinki",
-"stage": "Hesari",
-"title": "Äitisi, Klytaimestra",
-"genre": "Draama",
-"dur": 125,
-"inter": true,
-"lang": "suomi",
-"subs": "Tekstitys englanniksi ja selkeällä suomen kielellä keskiviikkoisin ja perjantaisin",
-"page": "https://www.ryhmateatteri.fi/ohjelma/aitisi-klytaimestra/",
-"desc": "Esitys muuntaa teatterin näyttämön keittiöksi, jossa äidin ylisukulvinen kohtalo ja oireileva äidinrakkaus purkautuvat. Näytelmä tutkii äitiyden myyttiä ja perheen keskellä ikuisesti työskenteleväns äidin kohtaloa antiikin Elektra-tragedian kautta.",
-"dv": 2
-},
 "kom-teatteri-poiskatsojat": {
 "theatre": "KOM-teatteri",
 "city": "Helsinki",
@@ -213,6 +185,20 @@
 "desc": "Esitys käsittelee länsimaiden poliitikkojen ja median välinpitämättömyyttä Gazan kriisiä kohtaan. Dokumentaariseen faktoihin pohjautuva, mustan huumorin sävyttämä teoksi tuo näyttämölle faktaperustaista tietoa maailmanpolitiikan monimutkaisista kysymyksistä.",
 "dv": 2
 },
+"q-teatteri-aukeema-nayttamoessee": {
+"theatre": "Q-teatteri",
+"city": "Helsinki",
+"stage": "Puoli-Q",
+"title": "Aukeema – näyttämöessee",
+"genre": "Draama",
+"dur": 80,
+"inter": false,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.q-teatteri.fi/esitykset/aukeema---nayttamoessee",
+"desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumista kolmen näyttelijän kautta, käsitellen läsnäoloa, luopumista sekä kroonisen kivun ja pystyvyyden teemoja. Teoksessa kysytään, mitä pidämme esittämisen arvoisena ja minkä jätämme näkymättömiin.",
+"dv": 2
+},
 "zodiak-uuden-tanssin-imperial-stage": {
 "theatre": "Zodiak – Uuden tanssin keskus",
 "city": "Helsinki",
@@ -225,20 +211,6 @@
 "subs": null,
 "page": "https://www.zodiak.fi/index%2ephp/fi/ohjelmisto/imperial-stage",
 "desc": "Marika Peuran koreografinen teos tutkii imperiumin ytimessä olevaa ruumista ja imperialistisen elämäntavan ristiriitoja. Esitys syventyy siihen, kuinka järjestelmät muovaavat ajatuksiamme ja halujamme sekä reflektoi taiteilijan sosiopoliittista asemaa.",
-"dv": 2
-},
-"teatteri-vantaa-viirun-ja-pesosen-joulu": {
-"theatre": "Teatteri Vantaa",
-"city": "Vantaa",
-"stage": "Silkkisali",
-"title": "Viirun ja Pesosen joulu",
-"genre": "Lapsille",
-"dur": 30,
-"inter": false,
-"lang": "suomi",
-"subs": null,
-"page": "https://teatterivantaa.fi/portfolio/viirun-ja-pesosen-joulu/",
-"desc": "Viiru-kissa ja Pesonen valmistautuvat jouluun tekemällä jouluvalmisteluja ja hankkimalla kuusta ja lahjoja. Pesonen yrittää salaa valmistaa joulupukkia esitykseen, mutta matkan varrella sattuu monenlaisia kummallisia asioita.",
 "dv": 2
 },
 "teatteri-vantaa-grumpy-old-women-entisten-nuorten-kapina": {
@@ -258,7 +230,7 @@
 "teatteri-vantaa-ikitahti-annikki-tahden-tarina": {
 "theatre": "Teatteri Vantaa",
 "city": "Vantaa",
-"stage": "Silkkisali",
+"stage": "Teatteri Vantaa",
 "title": "Ikitähti – Annikki Tähden tarina",
 "genre": "Musikaali",
 "dur": 130,
@@ -268,114 +240,30 @@
 "page": "https://teatterivantaa.fi/portfolio/ikitahti-annikki-tahden-tarina/",
 "desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka tuo näyttämölle muistojen kauneutta ja hänen rakastettuja iskelmäkappaleita. Esitys käsittelee tinkimätöntä taiteilijaaa, joka säilytti uskon musiikin voimaan läpi uransa.",
 "dv": 2
+},
+"teatteri-vantaa-saiturin-joulu": {
+"theatre": "Teatteri Vantaa",
+"city": "Vantaa",
+"stage": "Teatteri Vantaa",
+"title": "Saiturin joulu",
+"genre": "Musikaali",
+"dur": 100,
+"inter": true,
+"lang": "suomi",
+"subs": null,
+"page": "https://teatterivantaa.fi/portfolio/saiturin-joulu-2/",
+"desc": "Hulvatoni musiikkikomedia, joka yhdistää teatteria, fyysistä komediaa ja musiikkia. Esitys perustuu Charles Dickensin klassikkoteokseen ja kertoo jouluun kyllästyneestä Scroogesta, jonka jouluyö muuttaa hänen näkemyksiään elämästä.",
+"dv": 2
 }
 },
 "showings": [
 {
-"p": "teatteri-vantaa-viirun-ja-pesosen-joulu",
-"date": "2026-11-28",
-"time": "11.00",
-"price": 15,
-"avail": "unknown",
-"url": "https://teatterivantaa.fi/portfolio/viirun-ja-pesosen-joulu/"
-},
-{
 "p": "kom-teatteri-poiskatsojat",
-"date": "2026-11-28",
-"time": "13.00",
+"date": "2026-11-29",
+"time": "18.30",
 "price": 46,
 "avail": "unknown",
 "url": "https://kom.lippu.fi/webshop/webticket/shop?production=70"
-},
-{
-"p": "suomen-kansallisteat-mirdja",
-"date": "2026-11-28",
-"time": "13.00",
-"price": 49,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645849/?affiliate=ADV&language=fi",
-"note": "Kantaesitys 25.11.2026"
-},
-{
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-11-28",
-"time": "13.00",
-"price": 48,
-"avail": "few",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645936/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-viides-askel",
-"date": "2026-11-28",
-"time": "13.00",
-"price": 42,
-"avail": "many",
-"url": "https://www.lippu.fi/event/viides-askel-suomen-kansallisteatteri-21645830/?affiliate=ADV&language=fi"
-},
-{
-"p": "ryhmateatteri-aitisi-klytaimestra",
-"date": "2026-11-28",
-"time": "14.00",
-"price": null,
-"avail": "many",
-"url": "https://www.tiketti.fi/tapahtuma/118111"
-},
-{
-"p": "zodiak-uuden-tanssin-imperial-stage",
-"date": "2026-11-28",
-"time": "15.00",
-"price": null,
-"avail": "unknown",
-"url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
-},
-{
-"p": "svenska-teatern-blaue-frau-anstaller",
-"date": "2026-11-28",
-"time": "16.00",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9558/"
-},
-{
-"p": "svenska-teatern-onko-taalla-kuuma",
-"date": "2026-11-28",
-"time": "16.00",
-"price": null,
-"avail": "few",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9402/"
-},
-{
-"p": "svenska-teatern-pelle-svanslos",
-"date": "2026-11-28",
-"time": "18.00",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12274/9279/"
-},
-{
-"p": "suomen-kansallisteat-lady-t",
-"date": "2026-11-28",
-"time": "18.30",
-"price": 49,
-"avail": "many",
-"url": "https://www.lippu.fi/event/lady-t-pieni-nayttamo-suomen-kansallisteatteri-22026000/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-toinen-tasavalta",
-"date": "2026-11-28",
-"time": "18.30",
-"price": 52,
-"avail": "few",
-"url": "https://www.lippu.fi/event/toinen-tasavalta-suomen-kansallisteatteri-21645864/?affiliate=ADV&language=fi"
-},
-{
-"p": "zodiak-uuden-tanssin-imperial-stage",
-"date": "2026-11-28",
-"time": "19.00",
-"price": null,
-"avail": "unknown",
-"url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/",
-"note": "Ensi-ilta"
 },
 {
 "p": "teatteri-vantaa-grumpy-old-women-entisten-nuorten-kapina",
@@ -385,14 +273,6 @@
 "avail": "few",
 "url": "https://teatterivantaa.fi/portfolio/grumpy-old-women-entisten/",
 "note": "K18-tilaisuus"
-},
-{
-"p": "suomen-kansallisteat-mirdja",
-"date": "2026-11-30",
-"time": "18.30",
-"price": 49,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645850/?affiliate=ADV&language=fi"
 },
 {
 "p": "suomen-kansallisteat-viidakon-villit-naiset",
@@ -468,6 +348,14 @@
 "url": "https://embed.netticket.fi/ikitahti-vantaa"
 },
 {
+"p": "q-teatteri-aukeema-nayttamoessee",
+"date": "2026-12-02",
+"time": "18.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
+},
+{
 "p": "kom-teatteri-poiskatsojat",
 "date": "2026-12-02",
 "time": "18.30",
@@ -482,14 +370,6 @@
 "price": 15,
 "avail": "unknown",
 "url": "https://www.kansallisteatteri.fi/esitys/unenomaisia"
-},
-{
-"p": "suomen-kansallisteat-viides-askel",
-"date": "2026-12-02",
-"time": "18.30",
-"price": 42,
-"avail": "sold",
-"url": "https://www.kansallisteatteri.fi/esitys/viides-askel"
 },
 {
 "p": "svenska-teatern-anglagard",
@@ -524,14 +404,6 @@
 "url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
 },
 {
-"p": "teatteri-vantaa-viirun-ja-pesosen-joulu",
-"date": "2026-12-03",
-"time": "09.30",
-"price": 13,
-"avail": "unknown",
-"url": "https://embed.netticket.fi/viirun-ja-pesosen-joulu-vantaa"
-},
-{
 "p": "teatteri-vantaa-ikitahti-annikki-tahden-tarina",
 "date": "2026-12-03",
 "time": "14.00",
@@ -540,12 +412,12 @@
 "url": "https://embed.netticket.fi/ikitahti-vantaa"
 },
 {
-"p": "teatteri-vantaa-viirun-ja-pesosen-joulu",
+"p": "q-teatteri-aukeema-nayttamoessee",
 "date": "2026-12-03",
 "time": "18.00",
-"price": 15,
+"price": null,
 "avail": "unknown",
-"url": "https://embed.netticket.fi/viirun-ja-pesosen-joulu-vantaa"
+"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
 },
 {
 "p": "suomen-kansallisteat-mirdja",
@@ -554,14 +426,6 @@
 "price": 49,
 "avail": "few",
 "url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645852/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-taru-hohtavasta-helmesta",
-"date": "2026-12-03",
-"time": "18.30",
-"price": 42,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650358/?affiliate=ADV&language=fi"
 },
 {
 "p": "svenska-teatern-anglagard",
@@ -578,6 +442,14 @@
 "price": null,
 "avail": "unknown",
 "url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
+},
+{
+"p": "q-teatteri-aukeema-nayttamoessee",
+"date": "2026-12-04",
+"time": "18.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
 },
 {
 "p": "svenska-teatern-pelle-svanslos",
@@ -623,7 +495,7 @@
 "p": "svenska-teatern-ballader-och-oforskamdheter",
 "date": "2026-12-04",
 "time": "19.00",
-"price": 30,
+"price": null,
 "avail": "sold",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12297/9569/"
 },
@@ -634,6 +506,79 @@
 "price": null,
 "avail": "many",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9561/"
+},
+{
+"p": "kom-teatteri-poiskatsojat",
+"date": "2026-12-05",
+"time": "13.00",
+"price": 46,
+"avail": "unknown",
+"url": "https://kom.lippu.fi/webshop/webticket/shop?production=70"
+},
+{
+"p": "q-teatteri-aukeema-nayttamoessee",
+"date": "2026-12-05",
+"time": "13.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070",
+"note": "Rento näytös"
+},
+{
+"p": "suomen-kansallisteat-viides-askel",
+"date": "2026-12-05",
+"time": "13.00",
+"price": 42,
+"avail": "many",
+"url": "https://www.lippu.fi/event/viides-askel-suomen-kansallisteatteri-21645833/?affiliate=ADV&language=fi"
+},
+{
+"p": "svenska-teatern-pelle-svanslos",
+"date": "2026-12-05",
+"time": "13.00",
+"price": null,
+"avail": "many",
+"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12274/9281/"
+},
+{
+"p": "zodiak-uuden-tanssin-imperial-stage",
+"date": "2026-12-05",
+"time": "15.00",
+"price": null,
+"avail": "unknown",
+"url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
+},
+{
+"p": "svenska-teatern-blaue-frau-anstaller",
+"date": "2026-12-05",
+"time": "16.00",
+"price": null,
+"avail": "many",
+"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9562/"
+},
+{
+"p": "teatteri-vantaa-saiturin-joulu",
+"date": "2026-12-05",
+"time": "17.00",
+"price": 24,
+"avail": "unknown",
+"url": "https://embed.netticket.fi/saiturin-joulu-vantaa"
+},
+{
+"p": "suomen-kansallisteat-mirdja",
+"date": "2026-12-05",
+"time": "18.30",
+"price": 49,
+"avail": "many",
+"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645853/?affiliate=ADV&language=fi"
+},
+{
+"p": "suomen-kansallisteat-viidakon-villit-naiset",
+"date": "2026-12-05",
+"time": "18.30",
+"price": 48,
+"avail": "many",
+"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645938/?affiliate=ADV&language=fi"
 }
 ],
 "theatres": [
@@ -656,7 +601,8 @@
 {
 "name": "Ryhmäteatteri",
 "city": "Helsinki",
-"status": "ok"
+"status": "none",
+"note": "Ei näytöksiä tai tietoja ei saatu haettua"
 },
 {
 "name": "KOM-teatteri",
@@ -666,8 +612,7 @@
 {
 "name": "Q-teatteri",
 "city": "Helsinki",
-"status": "none",
-"note": "Ei näytöksiä tai ajat eivät vielä haettavissa"
+"status": "ok"
 },
 {
 "name": "Teatteri Jurkka",
