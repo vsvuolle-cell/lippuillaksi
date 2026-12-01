@@ -8,7 +8,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Nobel-palkitun Imre Kertészin romaaniin perustuva näyttämöpalapeli, jossa kustannustoimittaja jäljittää kadonnutta romaania ja ajautuu pakkomielteen, joka kietoutuu Euroopan historian tragedioihin. Esitys tutkii muistia, traumaa ja menneisyyden pitkää varjoa.",
 "dv": 2,
@@ -176,7 +176,7 @@
 "page": "https://hkt.fi/esitykset/kotijoukot/",
 "desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-07"
 },
 "/teatteri/helsingin-kaupunginteatteri/nauravan-kulkurin-tarina/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -515,7 +515,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Esityksessä käsitellään Britannian entisen pääministeri Margaret Thatcherin ja hotellityöläinen Linda Elliottin kohtaamista, kun muistisairauden kurittama Thatcher asuu Lontoon hotellissa. Näytelmä pohtii poliittisten päätösten vaikutusta yksittäisten ihmisten elämään.",
 "dv": 2,
@@ -1194,7 +1194,7 @@
 "page": "https://hkt.fi/esitykset/no-no-2/",
 "desc": "no-no on Kenneth Kvarnströmin klassikkoteos nykytanssista, joka esitettiin ensimmäisen kerran 1996 ja juhlistaa nyt 30-vuotista elämäänsä. Teoksen intensiivinen likerituaali tasapainottelee äärimmäisen fyysisyyden ja sensuellisen runollisuuden välillä, ilmaisien itseään pelkän tanssin kautta.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-07"
 },
 "/teatteri/svenska-teatern/onko-taalla-kuuma/": {
 "theatre": "Svenska Teatern",
@@ -1250,7 +1250,7 @@
 "dur": 175,
 "inter": true,
 "lang": "suomi",
-"subs": null,
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
@@ -1487,7 +1487,7 @@
 "title": "Unenomaisia",
 "genre": "Draama",
 "dur": 55,
-"inter": null,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/unenomaisia",
@@ -1584,5 +1584,34 @@
 "desc": "Jaakko Saariluoma esittää älykkään ja hauska stand up -komiikkaansa, jossa hän analysoi ihmisen psyykkisiä puolia ja löytää niistä humoristisia näkökulmia. Esitys on tarkkanäköistä ja räjähtävän hauskan oloista.",
 "dv": 2,
 "last": "2026-12-05"
+},
+"/teatteri/teatteri-jurkka/mita-tapahtui-oliverille/": {
+"theatre": "Teatteri Jurkka",
+"city": "Helsinki",
+"stage": "Teatteri Jurkka",
+"title": "Mitä tapahtui Oliverille?",
+"genre": "Draama",
+"dur": null,
+"inter": null,
+"lang": null,
+"subs": null,
+"page": "https://www.jurkka.fi/kalenteri/",
+"desc": "",
+"last": "2026-12-07"
+},
+"/teatteri/zodiak-uuden-tanssin-keskus/zodiak-laboratory-tuulia-soininen/": {
+"theatre": "Zodiak – Uuden tanssin keskus",
+"city": "Helsinki",
+"stage": "Zodiak Studio B2",
+"title": "Zodiak Laboratory: Tuulia Soininen",
+"genre": "Ooppera ja tanssi",
+"dur": null,
+"inter": null,
+"lang": null,
+"subs": null,
+"page": "https://www.zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen",
+"desc": "Tanssitaiteilija Tuulia Soinisen residenssiprojekti, jossa tutkitaan intiimiyttä, traumakehoa ja eettisiä työskentelytapoja nykytanssin kontekstissa queer-feministisestä näkökulmasta. Työ hyödyntää liikkeen laadullisia ulottuvuuksia ja kehon alastomuuden koreografisena elementtinä.",
+"dv": 2,
+"last": "2026-12-04"
 }
 }

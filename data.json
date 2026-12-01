@@ -1,7 +1,7 @@
 {
-"updated": "2026-11-30T16:23+02:00",
-"from": "2026-11-30",
-"to": "2026-12-06",
+"updated": "2026-12-01T23:55+02:00",
+"from": "2026-12-01",
+"to": "2026-12-07",
 "productions": {
 "suomen-kansallisteat-lady-t": {
 "theatre": "Suomen Kansallisteatteri",
@@ -12,7 +12,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Esityksessä käsitellään Britannian entisen pääministeri Margaret Thatcherin ja hotellityöläinen Linda Elliottin kohtaamista, kun muistisairauden kurittama Thatcher asuu Lontoon hotellissa. Näytelmä pohtii poliittisten päätösten vaikutusta yksittäisten ihmisten elämään.",
 "dv": 2
@@ -26,7 +26,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Nobel-palkitun Imre Kertészin romaaniin perustuva näyttämöpalapeli, jossa kustannustoimittaja jäljittää kadonnutta romaania ja ajautuu pakkomielteen, joka kietoutuu Euroopan historian tragedioihin. Esitys tutkii muistia, traumaa ja menneisyyden pitkää varjoa.",
 "dv": 2
@@ -40,7 +40,7 @@
 "dur": 175,
 "inter": true,
 "lang": "suomi",
-"subs": null,
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2
@@ -101,6 +101,20 @@
 "desc": "Kahden miehen, toipuvien alkoholistien Lukan ja Jarmon, välinen kohtaaminen AA-ohjelmassa johtaa moraaliseen itsetutkiskeluun ja vertaistuen muuttumiseen ironian välineeksi. Näytelmä käsittelee yksinäisyyttä, epätoivoa ja ihmisen heikkouksia mustalla huumorilla.",
 "dv": 2
 },
+"suomen-kansallisteat-starman": {
+"theatre": "Suomen Kansallisteatteri",
+"city": "Helsinki",
+"stage": "Suuri näyttämö",
+"title": "Starman",
+"genre": "Draama",
+"dur": 120,
+"inter": true,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.kansallisteatteri.fi/esitys/starman",
+"desc": "Tähtienvälinen soturi Starman saapuu monologiesitykseen puuttamaan luonnonsuojelun kasvavaan suosioon, joka häiritsee galaktisen hallinnon suunnitelmia. Näytelmä on satiirinen pohdinta luonnon monimuotoisuuden vähenemisestä ja ihmiskunnan tulevaisuudesta.",
+"dv": 2
+},
 "suomen-kansallisteat-unenomaisia": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
@@ -108,39 +122,11 @@
 "title": "Unenomaisia",
 "genre": "Draama",
 "dur": 55,
-"inter": null,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/unenomaisia",
 "desc": "Tuukka Pietarisen runoihin perustuva musiikillinen runoesitys, joka käsittelee elämänpolkua, ihmisen suhdetta sukupolviin sekä iloa ja luopumista. Näyttelijä Leena Rapolan tulkitsemia runoja ja lauluja yhdistää pianisti Elina Saksalan musiikki.",
-"dv": 2
-},
-"helsingin-kaupungint-kotijoukot": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Arena-näyttämö",
-"title": "Kotijoukot",
-"genre": "Komedia",
-"dur": 120,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/kotijoukot/",
-"desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
-"dv": 2
-},
-"helsingin-kaupungint-no-no": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "no-no",
-"genre": "Ooppera ja tanssi",
-"dur": 75,
-"inter": false,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/no-no-2/",
-"desc": "no-no on Kenneth Kvarnströmin klassikkoteos nykytanssista, joka esitettiin ensimmäisen kerran 1996 ja juhlistaa nyt 30-vuotista elämäänsä. Teoksen intensiivinen likerituaali tasapainottelee äärimmäisen fyysisyyden ja sensuellisen runollisuuden välillä, ilmaisien itseään pelkän tanssin kautta.",
 "dv": 2
 },
 "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille": {
@@ -213,6 +199,20 @@
 "desc": "Uudelleen kertaileva Shakespearen klassikko, jossa Julia ottaa elämänsä omiin käsiinsä ja seikkailee energisesti 90- ja 2000-luvun alun pophittien soidessa. Musikaali yhdistää tutun rakkaustarinan räiskyvään moderniin esitykseen.",
 "dv": 2
 },
+"helsingin-kaupungint-no-no": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Pieni näyttämö",
+"title": "no-no",
+"genre": "Ooppera ja tanssi",
+"dur": 75,
+"inter": false,
+"lang": "suomi",
+"subs": null,
+"page": "https://hkt.fi/esitykset/no-no-2/",
+"desc": "no-no on Kenneth Kvarnströmin klassikkoteos nykytanssista, joka esitettiin ensimmäisen kerran 1996 ja juhlistaa nyt 30-vuotista elämäänsä. Teoksen intensiivinen likerituaali tasapainottelee äärimmäisen fyysisyyden ja sensuellisen runollisuuden välillä, ilmaisien itseään pelkän tanssin kautta.",
+"dv": 2
+},
 "helsingin-kaupungint-elolliset": {
 "theatre": "Helsingin Kaupunginteatteri",
 "city": "Helsinki",
@@ -225,6 +225,20 @@
 "subs": null,
 "page": "https://hkt.fi/esitykset/elolliset/",
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta. Esitys tutkii, kuinka länsimainen ihminen on ymmärtänyt voivansa pyyhkiä elävien kirjoista sekä yksittäisiä lajeja että kokonaisia elolajeja.",
+"dv": 2
+},
+"helsingin-kaupungint-kotijoukot": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Arena-näyttämö",
+"title": "Kotijoukot",
+"genre": "Komedia",
+"dur": 120,
+"inter": null,
+"lang": "suomi",
+"subs": null,
+"page": "https://hkt.fi/esitykset/kotijoukot/",
+"desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
 "dv": 2
 },
 "helsingin-kaupungint-de-obehoriga": {
@@ -339,20 +353,6 @@
 "desc": "Musikaali kertoo kahden kosmopoliittin, Fannyn ja Zachariaksen, odottamattomasta saapumisesta pienelle suomalaiselle maaseutukylään, mikä järkyttää paikallisten traditioita ja ennakkoluuloja. Esityksessä käsitellään ystävyyden, vapauteen ja glamuuriin, kun nämä kaksi muukalaismaista henkilöä tuovat muutosta kylän elämään.",
 "dv": 2
 },
-"svenska-teatern-topelius-och-teatern": {
-"theatre": "Svenska Teatern",
-"city": "Helsinki",
-"stage": "Rundvandring",
-"title": "Topelius och teatern",
-"genre": "Draama",
-"dur": 90,
-"inter": null,
-"lang": "ruotsi",
-"subs": null,
-"page": "https://svenskateatern.fi/repertoar/topelius-och-teatern/",
-"desc": "Historiallinen opastettu kierros Svenska Teatterissa, jossa näyttelijä Simon Häger esittää kirjailija Zacharias Topeliusta ja johdattaa yleisöä teatterin värikästä menneisyyttä ja 1860-luvun tapahtumia läpi.",
-"dv": 2
-},
 "kom-teatteri-poiskatsojat": {
 "theatre": "KOM-teatteri",
 "city": "Helsinki",
@@ -366,6 +366,19 @@
 "page": "https://kom-teatteri.fi/ohjelmisto/poiskatsojat/",
 "desc": "Esitys käsittelee länsimaiden poliitikkojen ja median välinpitämättömyyttä Gazan kriisiä kohtaan. Dokumentaariseen faktoihin pohjautuva, mustan huumorin sävyttämä teoksi tuo näyttämölle faktaperustaista tietoa maailmanpolitiikan monimutkaisista kysymyksistä.",
 "dv": 2
+},
+"teatteri-jurkka-mita-tapahtui-oliverille": {
+"theatre": "Teatteri Jurkka",
+"city": "Helsinki",
+"stage": "Teatteri Jurkka",
+"title": "Mitä tapahtui Oliverille?",
+"genre": "Draama",
+"dur": null,
+"inter": null,
+"lang": null,
+"subs": null,
+"page": "https://www.jurkka.fi/kalenteri/",
+"desc": ""
 },
 "teatteri-avoimet-ove-uuden-vuoden-yo": {
 "theatre": "Teatteri Avoimet Ovet",
@@ -465,10 +478,24 @@
 "desc": "Marika Peuran koreografinen teos tutkii imperiumin ytimessä olevaa ruumista ja imperialistisen elämäntavan ristiriitoja. Esitys syventyy siihen, kuinka järjestelmät muovaavat ajatuksiamme ja halujamme sekä reflektoi taiteilijan sosiopoliittista asemaa.",
 "dv": 2
 },
+"zodiak-uuden-tanssin-zodiak-laboratory-tuulia-soininen": {
+"theatre": "Zodiak – Uuden tanssin keskus",
+"city": "Helsinki",
+"stage": "Zodiak Studio B2",
+"title": "Zodiak Laboratory: Tuulia Soininen",
+"genre": "Ooppera ja tanssi",
+"dur": null,
+"inter": null,
+"lang": null,
+"subs": null,
+"page": "https://www.zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen",
+"desc": "Tanssitaiteilija Tuulia Soinisen residenssiprojekti, jossa tutkitaan intiimiyttä, traumakehoa ja eettisiä työskentelytapoja nykytanssin kontekstissa queer-feministisestä näkökulmasta. Työ hyödyntää liikkeen laadullisia ulottuvuuksia ja kehon alastomuuden koreografisena elementtinä.",
+"dv": 2
+},
 "teatteri-vantaa-grumpy-old-women-entisten-nuorten-kapina": {
 "theatre": "Teatteri Vantaa",
 "city": "Vantaa",
-"stage": "Silkkisali",
+"stage": "Teatteri Vantaa",
 "title": "Grumpy Old Women – entisten nuorten kapina",
 "genre": "Komedia",
 "dur": 120,
@@ -477,20 +504,6 @@
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/grumpy-old-women-entisten/",
 "desc": "Kolmen naisen komediaesitys, jossa keskipisteessä ovat ikääntyneet naiset, jotka eivät enää pyydä anteeksi ja puhuivat suodattamattomasti maailman hölmöydestä. Esitys käsittelee elämästä selviytymistä huumorin ja itseironian avulla.",
-"dv": 2
-},
-"teatteri-vantaa-ikitahti-annikki-tahden-tarina": {
-"theatre": "Teatteri Vantaa",
-"city": "Vantaa",
-"stage": "Silkkisali",
-"title": "Ikitähti – Annikki Tähden tarina",
-"genre": "Musikaali",
-"dur": 130,
-"inter": true,
-"lang": "suomi",
-"subs": null,
-"page": "https://teatterivantaa.fi/portfolio/ikitahti-annikki-tahden-tarina/",
-"desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka tuo näyttämölle muistojen kauneutta ja hänen rakastettuja iskelmäkappaleita. Esitys käsittelee tinkimätöntä taiteilijaaa, joka säilytti uskon musiikin voimaan läpi uransa.",
 "dv": 2
 },
 "teatteri-vantaa-saiturin-joulu": {
@@ -510,60 +523,13 @@
 },
 "showings": [
 {
-"p": "teatteri-vantaa-grumpy-old-women-entisten-nuorten-kapina",
-"date": "2026-11-30",
-"time": "14.00",
-"price": 24,
-"avail": "few",
-"url": "https://teatterivantaa.fi/portfolio/grumpy-old-women-entisten/"
-},
-{
-"p": "helsingin-kaupungint-kotijoukot",
-"date": "2026-11-30",
-"time": "18.30",
-"price": 52,
-"avail": "few",
-"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462589/?affiliate=HKK&language=fi"
-},
-{
-"p": "suomen-kansallisteat-mirdja",
-"date": "2026-11-30",
-"time": "18.30",
-"price": 49,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645850/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-11-30",
-"time": "18.30",
-"price": 48,
-"avail": "many",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645937/?affiliate=ADV&language=fi"
-},
-{
-"p": "helsingin-kaupungint-no-no",
-"date": "2026-11-30",
-"time": "19.30",
-"price": 45,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618746/?affiliate=HKK&language=fi"
-},
-{
 "p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
 "date": "2026-12-01",
 "time": "10.00",
-"price": 18,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028596/?affiliate=HKK&language=fi"
-},
-{
-"p": "svenska-teatern-topelius-och-teatern",
-"date": "2026-12-01",
-"time": "17.00",
 "price": null,
-"avail": "sold",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12017/9450/"
+"avail": "few",
+"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028596/?affiliate=HKK&language=fi",
+"seats": 4
 },
 {
 "p": "teatteri-avoimet-ove-sutela-salminen-stand-up",
@@ -586,7 +552,7 @@
 "p": "helsingin-kaupungint-julia",
 "date": "2026-12-01",
 "time": "18.30",
-"price": 96,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985493/?affiliate=HKK&language=fi"
 },
@@ -594,7 +560,7 @@
 "p": "helsingin-kaupungint-kurtturuusut",
 "date": "2026-12-01",
 "time": "18.30",
-"price": 47,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/kurtturuusut-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21458577/?affiliate=HKK&language=fi"
 },
@@ -602,7 +568,7 @@
 "p": "helsingin-kaupungint-liisa-pelimaassa",
 "date": "2026-12-01",
 "time": "18.30",
-"price": 19,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030855/?affiliate=HKK&language=fi"
 },
@@ -610,7 +576,7 @@
 "p": "helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47",
 "date": "2026-12-01",
 "time": "18.30",
-"price": 21.5,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/nar-baba-faller-i-poolen-ar-kl-23-47-helsingin-kaupunginteatteri-lilla-teatern-22019573/?affiliate=HKK&language=fi"
 },
@@ -627,8 +593,16 @@
 "date": "2026-12-01",
 "time": "18.30",
 "price": 49,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645851/?affiliate=ADV&language=fi"
+"avail": "sold",
+"url": "https://www.kansallisteatteri.fi/esitys/mirdja"
+},
+{
+"p": "suomen-kansallisteat-starman",
+"date": "2026-12-01",
+"time": "18.30",
+"price": 45,
+"avail": "sold",
+"url": "https://www.kansallisteatteri.fi/esitys/starman"
 },
 {
 "p": "teatteri-vantaa-grumpy-old-women-entisten-nuorten-kapina",
@@ -636,15 +610,7 @@
 "time": "18.30",
 "price": 24,
 "avail": "unknown",
-"url": "https://teatterivantaa.fi/portfolio/grumpy-old-women-entisten/"
-},
-{
-"p": "svenska-teatern-blaue-frau-anstaller",
-"date": "2026-12-01",
-"time": "19.00",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9559/"
+"url": "https://embed.netticket.fi/grumpy-old-women-entisten-nuorten-kapina-vantaa"
 },
 {
 "p": "zodiak-uuden-tanssin-imperial-stage",
@@ -666,7 +632,7 @@
 "p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
 "date": "2026-12-02",
 "time": "10.00",
-"price": 18,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028597/?affiliate=HKK&language=fi"
 },
@@ -677,14 +643,6 @@
 "price": 52,
 "avail": "few",
 "url": "https://www.lippu.fi/event/toinen-tasavalta-suomen-kansallisteatteri-21645925/?affiliate=ADV&language=fi"
-},
-{
-"p": "teatteri-vantaa-ikitahti-annikki-tahden-tarina",
-"date": "2026-12-02",
-"time": "14.00",
-"price": 24,
-"avail": "unknown",
-"url": "https://embed.netticket.fi/ikitahti-vantaa"
 },
 {
 "p": "teatteri-avoimet-ove-sutela-salminen-stand-up",
@@ -706,7 +664,7 @@
 "p": "helsingin-kaupungint-julia",
 "date": "2026-12-02",
 "time": "18.30",
-"price": 96,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985494/?affiliate=HKK&language=fi"
 },
@@ -714,7 +672,7 @@
 "p": "helsingin-kaupungint-kurtturuusut",
 "date": "2026-12-02",
 "time": "18.30",
-"price": 47,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/kurtturuusut-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21458578/?affiliate=HKK&language=fi"
 },
@@ -722,7 +680,7 @@
 "p": "helsingin-kaupungint-liisa-pelimaassa",
 "date": "2026-12-02",
 "time": "18.30",
-"price": 19,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030860/?affiliate=HKK&language=fi"
 },
@@ -730,7 +688,7 @@
 "p": "helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47",
 "date": "2026-12-02",
 "time": "18.30",
-"price": 21.5,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/nar-baba-faller-i-poolen-ar-kl-23-47-helsingin-kaupunginteatteri-lilla-teatern-22019574/?affiliate=HKK&language=fi"
 },
@@ -749,14 +707,6 @@
 "price": 15,
 "avail": "unknown",
 "url": "https://www.kansallisteatteri.fi/esitys/unenomaisia"
-},
-{
-"p": "suomen-kansallisteat-viides-askel",
-"date": "2026-12-02",
-"time": "18.30",
-"price": 42,
-"avail": "sold",
-"url": "https://www.kansallisteatteri.fi/esitys/viides-askel"
 },
 {
 "p": "svenska-teatern-anglagard",
@@ -783,6 +733,15 @@
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9403/"
 },
 {
+"p": "teatteri-jurkka-mita-tapahtui-oliverille",
+"date": "2026-12-02",
+"time": "19.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.lippu.fi/event/teatteri-jurkka-mita-tapahtui-oliverille-teatteri-jurkka-21541941/?affiliate=ADV&language=fi",
+"note": "Ennakkonäytös"
+},
+{
 "p": "zodiak-uuden-tanssin-imperial-stage",
 "date": "2026-12-02",
 "time": "19.00",
@@ -802,7 +761,7 @@
 "p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
 "date": "2026-12-03",
 "time": "10.00",
-"price": 18,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028598/?affiliate=HKK&language=fi"
 },
@@ -810,17 +769,17 @@
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-03",
 "time": "13.00",
-"price": 45,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618747/?affiliate=HKK&language=fi"
 },
 {
-"p": "teatteri-vantaa-ikitahti-annikki-tahden-tarina",
+"p": "zodiak-uuden-tanssin-zodiak-laboratory-tuulia-soininen",
 "date": "2026-12-03",
-"time": "14.00",
-"price": 24,
+"time": "17.00",
+"price": null,
 "avail": "unknown",
-"url": "https://embed.netticket.fi/ikitahti-vantaa"
+"url": "https://www.zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen"
 },
 {
 "p": "aleksanterin-teatter-kuningatar-leena",
@@ -834,7 +793,7 @@
 "p": "helsingin-kaupungint-de-obehoriga",
 "date": "2026-12-03",
 "time": "18.30",
-"price": 43,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/de-obehoriga-helsingin-kaupunginteatteri-lilla-teatern-21462637/?affiliate=HKK&language=fi"
 },
@@ -842,7 +801,7 @@
 "p": "helsingin-kaupungint-elolliset",
 "date": "2026-12-03",
 "time": "18.30",
-"price": 47,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/elolliset-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22328598/?affiliate=HKK&language=fi"
 },
@@ -850,7 +809,7 @@
 "p": "helsingin-kaupungint-julia",
 "date": "2026-12-03",
 "time": "18.30",
-"price": 96,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985495/?affiliate=HKK&language=fi"
 },
@@ -858,7 +817,7 @@
 "p": "helsingin-kaupungint-kotijoukot",
 "date": "2026-12-03",
 "time": "18.30",
-"price": 52,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462590/?affiliate=HKK&language=fi"
 },
@@ -876,7 +835,8 @@
 "time": "18.30",
 "price": 42,
 "avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650358/?affiliate=ADV&language=fi"
+"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650358/?affiliate=ADV&language=fi",
+"note": "Ensi-ilta"
 },
 {
 "p": "svenska-teatern-anglagard",
@@ -887,12 +847,29 @@
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12264/9189/"
 },
 {
+"p": "teatteri-jurkka-mita-tapahtui-oliverille",
+"date": "2026-12-03",
+"time": "19.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.lippu.fi/event/teatteri-jurkka-mita-tapahtui-oliverille-teatteri-jurkka-21541942/?affiliate=ADV&language=fi",
+"note": "Ensi-ilta"
+},
+{
 "p": "zodiak-uuden-tanssin-imperial-stage",
 "date": "2026-12-03",
 "time": "19.00",
 "price": null,
 "avail": "unknown",
 "url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
+},
+{
+"p": "zodiak-uuden-tanssin-zodiak-laboratory-tuulia-soininen",
+"date": "2026-12-04",
+"time": "17.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.zodiak.fi/fi/ohjelmisto/zodiak-laboratory-tuulia-soininen"
 },
 {
 "p": "svenska-teatern-pelle-svanslos",
@@ -922,7 +899,7 @@
 "p": "helsingin-kaupungint-liisa-pelimaassa",
 "date": "2026-12-04",
 "time": "18.30",
-"price": 19,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030856/?affiliate=HKK&language=fi"
 },
@@ -930,7 +907,7 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2026-12-04",
 "time": "18.30",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426667/?affiliate=HKK&language=fi"
 },
@@ -970,7 +947,7 @@
 "p": "helsingin-kaupungint-kotijoukot",
 "date": "2026-12-04",
 "time": "19.00",
-"price": 52,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462617/?affiliate=HKK&language=fi"
 },
@@ -994,7 +971,7 @@
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-04",
 "time": "19.30",
-"price": 45,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618755/?affiliate=HKK&language=fi"
 },
@@ -1010,7 +987,7 @@
 "p": "helsingin-kaupungint-liisa-pelimaassa",
 "date": "2026-12-05",
 "time": "12.00",
-"price": 19,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030857/?affiliate=HKK&language=fi"
 },
@@ -1018,7 +995,7 @@
 "p": "helsingin-kaupungint-kotijoukot",
 "date": "2026-12-05",
 "time": "13.00",
-"price": 52,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462618/?affiliate=HKK&language=fi"
 },
@@ -1026,7 +1003,7 @@
 "p": "helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47",
 "date": "2026-12-05",
 "time": "13.00",
-"price": 21.5,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/nar-baba-faller-i-poolen-ar-kl-23-47-helsingin-kaupunginteatteri-lilla-teatern-22019581/?affiliate=HKK&language=fi"
 },
@@ -1034,7 +1011,7 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2026-12-05",
 "time": "13.00",
-"price": 64,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426668/?affiliate=HKK&language=fi"
 },
@@ -1042,7 +1019,7 @@
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-05",
 "time": "13.00",
-"price": 45,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618756/?affiliate=HKK&language=fi"
 },
@@ -1146,7 +1123,7 @@
 "p": "helsingin-kaupungint-elolliset",
 "date": "2026-12-05",
 "time": "18.30",
-"price": 47,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/elolliset-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21462216/?affiliate=HKK&language=fi"
 },
@@ -1154,7 +1131,7 @@
 "p": "helsingin-kaupungint-kotijoukot",
 "date": "2026-12-05",
 "time": "18.30",
-"price": 52,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462619/?affiliate=HKK&language=fi"
 },
@@ -1162,7 +1139,7 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2026-12-05",
 "time": "18.30",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426669/?affiliate=HKK&language=fi"
 },
@@ -1186,9 +1163,17 @@
 "p": "helsingin-kaupungint-club-act-one",
 "date": "2026-12-05",
 "time": "19.00",
-"price": 29,
+"price": null,
 "avail": "many",
 "url": "https://www.lippu.fi/event/club-actone-helsingin-kaupunginteatteri-studio-pasila-21462271/?affiliate=HKK&language=fi"
+},
+{
+"p": "teatteri-jurkka-mita-tapahtui-oliverille",
+"date": "2026-12-05",
+"time": "19.00",
+"price": null,
+"avail": "sold",
+"url": "https://www.jurkka.fi/kalenteri/"
 },
 {
 "p": "teatteri-avoimet-ove-jaakko-saariluoma-stand-up",
@@ -1197,6 +1182,30 @@
 "price": 30,
 "avail": "unknown",
 "url": "https://www.lippu.fi/artist/jaakko-saariluoma/jaakko-saariluoma-stand-up-k18-4159523/"
+},
+{
+"p": "helsingin-kaupungint-kotijoukot",
+"date": "2026-12-07",
+"time": "18.30",
+"price": null,
+"avail": "few",
+"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462591/?affiliate=HKK&language=fi"
+},
+{
+"p": "teatteri-jurkka-mita-tapahtui-oliverille",
+"date": "2026-12-07",
+"time": "19.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.lippu.fi/event/teatteri-jurkka-mita-tapahtui-oliverille-teatteri-jurkka-21541945/?affiliate=ADV&language=fi"
+},
+{
+"p": "helsingin-kaupungint-no-no",
+"date": "2026-12-07",
+"time": "19.30",
+"price": null,
+"avail": "sold",
+"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618748/?affiliate=HKK&language=fi"
 }
 ],
 "theatres": [
@@ -1235,8 +1244,7 @@
 {
 "name": "Teatteri Jurkka",
 "city": "Helsinki",
-"status": "none",
-"note": "Ei näytöksiä tai ajat eivät vielä haettavissa"
+"status": "ok"
 },
 {
 "name": "Teatteri Avoimet Ovet",
