@@ -72,7 +72,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset",
 "desc": "Kristian Smedsin uusi anarkistinen komedia, jossa kuusi suomalaista naista valitaan tosi-tv-tuotannon tähdiksi viidakkoon. Esitys yhdistää tosi-tv-teatteria, kilpailutehtäviä ja absurdia huumoria Keravalle rakennettuun teollisuushallin viidakkoon.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/suomen-kansallisteatteri/eino-leinon-eksat-enemman-ja-vahemman-muusina/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -146,7 +146,7 @@
 "page": "https://hkt.fi/esitykset/kurtturuusut/",
 "desc": "Neljä seitsemänkymppistä leskinaista ystävystä lähtenevät rohkeasti etsimään rakkautta ja elämää täysillä. Esitys on lämminhenkinen komedia ystävyydestä, rakkaudesta ja ikääntymisestä.",
 "dv": 2,
-"last": "2026-12-02"
+"last": "2026-12-09"
 },
 "/teatteri/helsingin-kaupunginteatteri/julia/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -161,7 +161,7 @@
 "page": "https://hkt.fi/esitykset/julia/",
 "desc": "Uudelleen kertaileva Shakespearen klassikko, jossa Julia ottaa elämänsä omiin käsiinsä ja seikkailee energisesti 90- ja 2000-luvun alun pophittien soidessa. Musikaali yhdistää tutun rakkaustarinan räiskyvään moderniin esitykseen.",
 "dv": 2,
-"last": "2026-12-03"
+"last": "2026-12-09"
 },
 "/teatteri/helsingin-kaupunginteatteri/kotijoukot/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -176,7 +176,7 @@
 "page": "https://hkt.fi/esitykset/kotijoukot/",
 "desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
 "dv": 2,
-"last": "2026-12-07"
+"last": "2026-12-09"
 },
 "/teatteri/helsingin-kaupunginteatteri/nauravan-kulkurin-tarina/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -311,7 +311,7 @@
 "page": "https://kom-teatteri.fi/ohjelmisto/poiskatsojat/",
 "desc": "Esitys käsittelee länsimaiden poliitikkojen ja median välinpitämättömyyttä Gazan kriisiä kohtaan. Dokumentaariseen faktoihin pohjautuva, mustan huumorin sävyttämä teoksi tuo näyttämölle faktaperustaista tietoa maailmanpolitiikan monimutkaisista kysymyksistä.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/kom-teatteri/mysterio-buffo/": {
 "theatre": "KOM-teatteri",
@@ -515,7 +515,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Esityksessä käsitellään Britannian entisen pääministeri Margaret Thatcherin ja hotellityöläinen Linda Elliottin kohtaamista, kun muistisairauden kurittama Thatcher asuu Lontoon hotellissa. Näytelmä pohtii poliittisten päätösten vaikutusta yksittäisten ihmisten elämään.",
 "dv": 2,
@@ -757,9 +757,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/ikitahti-annikki-tahden-tarina/",
-"desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka tuo näyttämölle muistojen kauneutta ja hänen rakastettuja iskelmäkappaleita. Esitys käsittelee tinkimätöntä taiteilijaaa, joka säilytti uskon musiikin voimaan läpi uransa.",
+"desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka käsittelee hänen uransa ja henkilökohtaisia muistojaan musiikin voiman kautta. Esityksessä kuullaan hänen rakastettuja iskelmäkappaleita kuten Muistatko Monrepos'n ja Kuningaskobra.",
 "dv": 2,
-"last": "2026-12-03"
+"last": "2026-12-08"
 },
 "/teatteri/aleksanterin-teatteri/pyha-kolminaiseus-stand-up-show/": {
 "theatre": "Aleksanterin teatteri",
@@ -879,7 +879,7 @@
 "page": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/",
 "desc": "Tytär yrittää ymmärtää, mitä hänen isälleen Baballe on tapahtunut, kun tämä joutuu yhteiskunnallisen kriisiin uuden maan integroitumisen seurauksena. Näytelmä käsittelee identiteettiä, yhteenkuulumista ja häpeää työelämän murroksessa.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-08"
 },
 "/teatteri/kom-teatteri/naza/": {
 "theatre": "KOM-teatteri",
@@ -907,9 +907,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/stella-x-tsuumi-pridgerton/",
-"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä toteutettu improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin ja musiikin kera. Jokainen esitys on oma itsenäinen kokonaisuutensa täydellisen arvaamattomuuden kera.",
+"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin ja musiikin kera. Jokainen esitys on oma itsenäinen ja viihdyttävä kokonaisuutensa.",
 "dv": 2,
-"last": "2026-11-18"
+"last": "2026-12-09"
 },
 "/teatteri/suomen-kansallisteatteri/lavaklubin-runoillat/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -999,7 +999,7 @@
 "page": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/",
 "desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja Ville-tontusta, joka päättää antaa Joulupukille lahjan jokaisena päivänä ennen joulua. Hauska ja lämminhenkinen joulusatu pienille teatteri-ystäville.",
 "dv": 2,
-"last": "2026-12-03"
+"last": "2026-12-09"
 },
 "/teatteri/suomen-kansallisteatteri/timo-tuominen-rendez-vous-avec-brel/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1074,7 +1074,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/viides-askel",
 "desc": "Kahden miehen, toipuvien alkoholistien Lukan ja Jarmon, välinen kohtaaminen AA-ohjelmassa johtaa moraaliseen itsetutkiskeluun ja vertaistuen muuttumiseen ironian välineeksi. Näytelmä käsittelee yksinäisyyttä, epätoivoa ja ihmisen heikkouksia mustalla huumorilla.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/kom-teatteri/naytelmatehdas/": {
 "theatre": "KOM-teatteri",
@@ -1134,7 +1134,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta",
 "desc": "Aili Somersalon teokseen perustuva draama, jossa seikkailijatonttu kohtaa mielikuvitusta ja teatterin taikaa täynnä olevat seikkailut. Esitys on suositeltu yli 6-vuotiaille.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-08"
 },
 "/teatteri/helsingin-kaupunginteatteri/alfred-backa-svenskfinlands-sista-satiriker/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -1224,7 +1224,7 @@
 "page": "https://svenskateatern.fi/repertoar/blaue-frau-anstaller/",
 "desc": "Spekulatiivinen dokumentaariteatteriesitys, joka tutkii työmarkkinajärjestelmää ja siihen liittyviä kysymyksiä palkkatyöstä ja sen merkityksestä. Esityksessä käytetään case-tutkimuksia ja haastatteluja tuodakseen esiin yli 340 000 työnhakijan päivittäisen todellisuuden.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/aleksanterin-teatteri/bella-italia/": {
 "theatre": "Aleksanterin teatteri",
@@ -1250,11 +1250,11 @@
 "dur": 175,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-08"
 },
 "/teatteri/suomen-kansallisteatteri/starman/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1329,7 +1329,7 @@
 "page": "https://svenskateatern.fi/repertoar/pelle-svanslos/",
 "desc": "Pelle Svanslös ja hänen ystävänsä Bill ja Bull seikkaavat värikkäässä seikkailussa, joka täynnä laulua, toimintaa ja sydäntä. Esityksessä yhdistyvät huumori ja lämpö sekä tarinat ulkopuolisuudesta ja oman paikan löytämisestä maailmasta.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/zodiak-uuden-tanssin-keskus/imperial-stage/": {
 "theatre": "Zodiak – Uuden tanssin keskus",
@@ -1341,10 +1341,10 @@
 "inter": null,
 "lang": null,
 "subs": null,
-"page": "https://www.zodiak.fi/fi/ohjelmisto/imperial-stage",
+"page": "https://www.zodiak.fi/index%2ephp/fi/ohjelmisto/imperial-stage",
 "desc": "Marika Peuran koreografinen teos tutkii imperiumin ytimessä olevaa ruumista ja imperialistisen elämäntavan ristiriitoja. Esitys syventyy siihen, kuinka järjestelmät muovaavat ajatuksiamme ja halujamme sekä reflektoi taiteilijan sosiopoliittista asemaa.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/teatteri-vantaa/viirun-ja-pesosen-joulu/": {
 "theatre": "Teatteri Vantaa",
@@ -1364,17 +1364,17 @@
 "/teatteri/teatteri-vantaa/saikkua-kiitos-osa-2/": {
 "theatre": "Teatteri Vantaa",
 "city": "Vantaa",
-"stage": "Silkkisali",
+"stage": "Teatteri Vantaa",
 "title": "Saikkua, kiitos! OSA 2",
 "genre": "Komedia",
-"dur": null,
-"inter": null,
+"dur": 120,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/saikkua-kiitos-osa-2/",
-"desc": "Suosittua Saikkua, kiitos! -trilogian toinen osa, joka syvennytään terveyskeskusten käytäville uusilla, huumorilla höystätyillä käänteillä. Esitykseen kuuluu myös Ismo Leikolan tekemiä lauluja.",
+"desc": "Huippusuositun trilogian toinen osa, joka syvennytään terveyskeskusten käytäville uusilla naurava-hermojen kutkuttavilla käänteillä. Esitykseen kuuluvat myös Ismo Leikolan räjäkkäät laulut.",
 "dv": 2,
-"last": "2026-11-27"
+"last": "2026-12-09"
 },
 "/teatteri/teatteri-avoimet-ovet/aurinkokuninkaani/": {
 "theatre": "Teatteri Avoimet Ovet",
@@ -1433,7 +1433,7 @@
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
 "desc": "Modernisoidun Liisa Ihmeellisessä maassa -version tapahtuu videopelimaailmassa, jossa sisarukset Liisa ja Leena joutuvat peliin ja kohtaavat erilaisia pelaajia ja pelihahmoja. Esitys sekoittaa klassikon uuteen ympäristöön, jossa virtuaalitodellisuden hallitsija Herttakuningatar asettaa Liisalle vaarallisia haasteita.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/svenska-teatern/topelius-och-teatern/": {
 "theatre": "Svenska Teatern",
@@ -1521,9 +1521,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.q-teatteri.fi/esitykset/aukeema---nayttamoessee",
-"desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumista kolmen näyttelijän kautta, käsitellen läsnäoloa, luopumista sekä kroonisen kivun ja pystyvyyden teemoja. Teoksessa kysytään, mitä pidämme esittämisen arvoisena ja minkä jätämme näkymättömiin.",
+"desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumiin mahdollisuuksia, keskittyen läsnäoloon, luopumiseen ja krooniseen kipuun. Kolmen näyttelijän kautta avautuva teos kysyy, mitä pidämme esittämisen arvoisena.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-09"
 },
 "/teatteri/teatteri-vantaa/saiturin-joulu/": {
 "theatre": "Teatteri Vantaa",
@@ -1546,9 +1546,9 @@
 "stage": "Teatteri Avoimet Ovet",
 "title": "Uuden vuoden yö",
 "genre": "Draama",
-"dur": null,
-"inter": null,
-"lang": null,
+"dur": 120,
+"inter": true,
+"lang": "suomi",
 "subs": null,
 "page": "https://www.avoimetovet.fi/uuden-vuoden-yo/",
 "desc": "Atos järjestää uuden vuoden juhlat, joihin saapuu joukko erilaisia vieraita. Juhlan edetessä hauskan pinnan alla nousee esille syvempiä teemoja kuten elämään pettyminen, uskonto ja toiveiden särkyminen.",
@@ -1596,7 +1596,7 @@
 "lang": null,
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
-"desc": "",
+"desc": "Esitys, jonka aiheesta sivulla ei anneta yksityiskohtaista kuvausta.",
 "last": "2026-12-07"
 },
 "/teatteri/zodiak-uuden-tanssin-keskus/zodiak-laboratory-tuulia-soininen/": {
