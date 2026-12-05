@@ -8,11 +8,11 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Imre Kertészin Nobel-palkitusta romaanista dramatisoidun teoksen keskiössä on kustannustoimittaja, joka etsii kadonnutta mestariteosta ja joutuu mysteerian myötä tutkimaan muistia, traumaa ja Euroopan historian katastrofeja. Esitys on monitasoinen näyttämöpalapeli, joka pohtii lopetuksia, alkuja ja historian sattumanvaraisuutta.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-11"
 },
 "/teatteri/suomen-kansallisteatteri/orvot/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -72,7 +72,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset",
 "desc": "Kristian Smedsin uusi anarkistinen komedia, jossa kuusi suomalaista naista valitaan tosi-tv-tuotannon tähdiksi viidakkoon. Esitys yhdistää tosi-tv-teatteria, kilpailutehtäviä ja absurdia huumoria Keravalle rakennettuun teollisuushallin viidakkoon.",
 "dv": 2,
-"last": "2026-12-09"
+"last": "2026-12-11"
 },
 "/teatteri/suomen-kansallisteatteri/eino-leinon-eksat-enemman-ja-vahemman-muusina/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -131,7 +131,7 @@
 "page": "https://hkt.fi/esitykset/de-obehoriga/",
 "desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä. Kun pelot kasvavat, esiin nousevat epäluulo, ahdistus ja vanhat naapurikonfliktit, kunnes kysymys siitä, mikä on totta ja mikä kuviteltua, rupeaa muokkaamaan heidän välejään.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/helsingin-kaupunginteatteri/kurtturuusut/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -161,7 +161,7 @@
 "page": "https://hkt.fi/esitykset/julia/",
 "desc": "Uudelleen kertaileva Shakespearen klassikko, jossa Julia ottaa elämänsä omiin käsiinsä ja seikkailee energisesti 90- ja 2000-luvun alun pophittien soidessa. Musikaali yhdistää tutun rakkaustarinan räiskyvään moderniin esitykseen.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/helsingin-kaupunginteatteri/kotijoukot/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -206,7 +206,7 @@
 "page": "https://hkt.fi/esitykset/elolliset/",
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta. Esitys tutkii, kuinka länsimainen ihminen on ymmärtänyt voivansa pyyhkiä elävien kirjoista sekä yksittäisiä lajeja että kokonaisia elolajeja.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/helsingin-kaupunginteatteri/club-act-one/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -281,7 +281,7 @@
 "page": "https://svenskateatern.fi/repertoar/anglagard/",
 "desc": "Musikaali kertoo kahden kosmopoliittin, Fannyn ja Zachariaksen, odottamattomasta saapumisesta pienelle suomalaiselle maaseutukylään, mikä järkyttää paikallisten traditioita ja ennakkoluuloja. Esityksessä käsitellään ystävyyden, vapauteen ja glamuuriin, kun nämä kaksi muukalaismaista henkilöä tuovat muutosta kylän elämään.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/ryhmateatteri/aitisi-klytaimestra/": {
 "theatre": "Ryhmäteatteri",
@@ -339,8 +339,8 @@
 "lang": null,
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
-"desc": "Esityksen tarkempia tietoja ei ole saatavilla sivulla.",
-"last": "2026-11-28"
+"desc": "",
+"last": "2026-12-11"
 },
 "/teatteri/teatteri-jurkka/vayla/": {
 "theatre": "Teatteri Jurkka",
@@ -384,7 +384,7 @@
 "page": "https://www.aleksanterinteatteri.fi/naytelma/kuningatar-leena/",
 "desc": "Kaksi näyttelijää esittää kuvitteellisen iskelmäkuningatar Leenan elämää yli kolmekymmenellä eri roolilla. Esitys käsittelee elämänvalintoja, rakkautta ja katastrofeja humoristisen ja koskettavan näkemyksen kautta.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-11"
 },
 "/teatteri/aleksanterin-teatteri/luolamies/": {
 "theatre": "Aleksanterin teatteri",
@@ -900,14 +900,14 @@
 "theatre": "Aleksanterin teatteri",
 "city": "Helsinki",
 "stage": "Aleksanterin teatteri",
-"title": "Stella x Tsuumi PRIDGERTÖN",
+"title": "Stella x Tsuumi: PRIDGERTÖN",
 "genre": "Komedia",
 "dur": 120,
 "inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/stella-x-tsuumi-pridgerton/",
-"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin ja musiikin kera. Jokainen esitys on oma itsenäinen ja viihdyttävä kokonaisuutensa.",
+"desc": "Epävirallinen ja improvisoitu parodia suoratoistohitistä, jossa yhdistyvät romantiikka, juonittelu ja skandaali. Esityksessä esiintyvät näyttelijät, tanssijat ja muusikot luovat energisen ja yllättävän kokonaisuuden, joka vaihtelee joka esityksessä.",
 "dv": 2,
 "last": "2026-12-10"
 },
@@ -1209,7 +1209,7 @@
 "page": "https://svenskateatern.fi/repertoar/onko-taalla-kuuma/",
 "desc": "Anna Hultin esittää omakohtaisen monologin vaihdevuosista, joiden biologiaa ja historiaa hän käsittelee huumorin, tieteen ja Shakespearen avulla. Esitys on yhtä aikaa monologi ja manifest, joka valaisee vaihdevuosiin liittyviä kysymyksiä naisille ja miehille.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/svenska-teatern/blaue-frau-anstaller/": {
 "theatre": "Svenska Teatern",
@@ -1224,7 +1224,7 @@
 "page": "https://svenskateatern.fi/repertoar/blaue-frau-anstaller/",
 "desc": "Spekulatiivinen dokumentaariteatteriesitys, joka tutkii työmarkkinajärjestelmää ja siihen liittyviä kysymyksiä palkkatyöstä ja sen merkityksestä. Esityksessä käytetään case-tutkimuksia ja haastatteluja tuodakseen esiin yli 340 000 työnhakijan päivittäisen todellisuuden.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/aleksanterin-teatteri/bella-italia/": {
 "theatre": "Aleksanterin teatteri",
@@ -1250,7 +1250,7 @@
 "dur": 175,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
@@ -1433,7 +1433,7 @@
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
 "desc": "Modernisoidun Liisa Ihmeellisessä maassa -version tapahtuu videopelimaailmassa, jossa sisarukset Liisa ja Leena joutuvat peliin ja kohtaavat erilaisia pelaajia ja pelihahmoja. Esitys sekoittaa klassikon uuteen ympäristöön, jossa virtuaalitodellisuden hallitsija Herttakuningatar asettaa Liisalle vaarallisia haasteita.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-11"
 },
 "/teatteri/svenska-teatern/topelius-och-teatern/": {
 "theatre": "Svenska Teatern",
@@ -1596,7 +1596,7 @@
 "lang": null,
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
-"desc": "Esitys, jonka aiheesta sivulla ei anneta yksityiskohtaista kuvausta.",
+"desc": "",
 "last": "2026-12-07"
 },
 "/teatteri/zodiak-uuden-tanssin-keskus/zodiak-laboratory-tuulia-soininen/": {
@@ -1613,5 +1613,35 @@
 "desc": "Tanssitaiteilija Tuulia Soinisen residenssiprojekti, jossa tutkitaan intiimiyttä, traumakehoa ja eettisiä työskentelytapoja nykytanssin kontekstissa queer-feministisestä näkökulmasta. Työ hyödyntää liikkeen laadullisia ulottuvuuksia ja kehon alastomuuden koreografisena elementtinä.",
 "dv": 2,
 "last": "2026-12-04"
+},
+"/teatteri/helsingin-kaupunginteatteri/christoffer-strandberg-kansanmies/": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Arena-näyttämö",
+"title": "Christoffer Strandberg – Kansanmies",
+"genre": "Komedia",
+"dur": 120,
+"inter": true,
+"lang": "suomi",
+"subs": null,
+"page": "https://hkt.fi/esitykset/christoffer-strandberg-kansanmies/",
+"desc": "Christoffer Strandbergin stand-up komiikkashow, jossa nauretaan vallan huipulle nousemiselle ja sieltä putoamiselle. Esityksessä yhdistyvät stand-up, musiikki ja hahmot, joilla viihdytään enemmistöistä vähemmistöihin, poliitikoista viihdemaailman tähtiin.",
+"dv": 2,
+"last": "2026-12-11"
+},
+"/teatteri/teatteri-avoimet-ovet/mikko-vaismaa-stand-up/": {
+"theatre": "Teatteri Avoimet Ovet",
+"city": "Helsinki",
+"stage": "Teatteri Avoimet Ovet",
+"title": "Mikko Vaismaa Stand Up",
+"genre": "Komedia",
+"dur": 60,
+"inter": false,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.avoimetovet.fi/suomen-stand-up-club-syksylla-2026",
+"desc": "Jyväskyläläinen stand up -koomikko Mikko Vaismaa esittää improvisoinnilla täynnä olevaa, lämminhenkistä komiikkaa, jossa jokainen ilta on ainutlaatuinen ja yleisöä yllättävä. Esityksestä lähdetään nauramaan ja syvemmän ymmärryksen kanssa maailmaan.",
+"dv": 2,
+"last": "2026-12-11"
 }
 }
