@@ -8,7 +8,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Imre Kertészin Nobel-palkitusta romaanista dramatisoidun teoksen keskiössä on kustannustoimittaja, joka etsii kadonnutta mestariteosta ja joutuu mysteerian myötä tutkimaan muistia, traumaa ja Euroopan historian katastrofeja. Esitys on monitasoinen näyttämöpalapeli, joka pohtii lopetuksia, alkuja ja historian sattumanvaraisuutta.",
 "dv": 2,
@@ -53,11 +53,11 @@
 "dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Tekstitys saatavilla englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
-"desc": "Esitys käsittelee Suomen pyrkimyksiä säilyttää demokratia Neuvostoliiton painostuksen ja sisäisten konfliktien keskellä sodanjälkeisestä ajasta 1980-luvulle. Urho Kekkosen rooliin keskittyvä esitys kertoo kansasta, joka vastoin odotuksia torjui uhkat ja rakensi hyvinvointiyhteiskunnan.",
+"desc": "Esitys käsittelee Suomen ponnisteluita säilyttää demokratiaa Neuvostoliiton painostuksen ja sisäisten poliittisten ristiriitojen keskellä sodanjälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on tarina kansakunnasta, joka torjui itseensä kohdistuneet uhat ja rakensi samalla hyvinvointiyhteiskunnan.",
 "dv": 2,
-"last": "2026-12-04"
+"last": "2026-12-12"
 },
 "/teatteri/suomen-kansallisteatteri/viidakon-villit-naiset/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -176,7 +176,7 @@
 "page": "https://hkt.fi/esitykset/kotijoukot/",
 "desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-12"
 },
 "/teatteri/helsingin-kaupunginteatteri/nauravan-kulkurin-tarina/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -191,7 +191,7 @@
 "page": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/",
 "desc": "Musiikkidraama Vesa-Matti Loirin elämästä ja hänen taiteestaan. Esitys kertoo, miten Loirista tuli koko Suomen kansan rakastama taiteilija, esitellen hänen tunnetuimpia roolihahmoja ja hänelle tärkeitä musiikkikappaleita.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-12"
 },
 "/teatteri/helsingin-kaupunginteatteri/elolliset/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -206,7 +206,7 @@
 "page": "https://hkt.fi/esitykset/elolliset/",
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta. Esitys tutkii, kuinka länsimainen ihminen on ymmärtänyt voivansa pyyhkiä elävien kirjoista sekä yksittäisiä lajeja että kokonaisia elolajeja.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/helsingin-kaupunginteatteri/club-act-one/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -221,7 +221,7 @@
 "page": "https://hkt.fi/esitykset/club-actone/",
 "desc": "Club act!one on stand-up-komiikan klubi, jossa Suomen johtavat koomikot esittävät stand-up-numeroita. Esityksessä yhdistyvät irrottelu, improvisaatio ja komiikan estradi.",
 "dv": 2,
-"last": "2026-12-05"
+"last": "2026-12-12"
 },
 "/teatteri/helsingin-kaupunginteatteri/kivia-taskussa/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -281,7 +281,7 @@
 "page": "https://svenskateatern.fi/repertoar/anglagard/",
 "desc": "Musikaali kertoo kahden kosmopoliittin, Fannyn ja Zachariaksen, odottamattomasta saapumisesta pienelle suomalaiselle maaseutukylään, mikä järkyttää paikallisten traditioita ja ennakkoluuloja. Esityksessä käsitellään ystävyyden, vapauteen ja glamuuriin, kun nämä kaksi muukalaismaista henkilöä tuovat muutosta kylän elämään.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/ryhmateatteri/aitisi-klytaimestra/": {
 "theatre": "Ryhmäteatteri",
@@ -311,7 +311,7 @@
 "page": "https://kom-teatteri.fi/ohjelmisto/poiskatsojat/",
 "desc": "Esitys käsittelee länsimaiden poliitikkojen ja median välinpitämättömyyttä Gazan kriisiä kohtaan. Dokumentaariseen faktoihin pohjautuva, mustan huumorin sävyttämä teoksi tuo näyttämölle faktaperustaista tietoa maailmanpolitiikan monimutkaisista kysymyksistä.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-12"
 },
 "/teatteri/kom-teatteri/mysterio-buffo/": {
 "theatre": "KOM-teatteri",
@@ -384,7 +384,7 @@
 "page": "https://www.aleksanterinteatteri.fi/naytelma/kuningatar-leena/",
 "desc": "Kaksi näyttelijää esittää kuvitteellisen iskelmäkuningatar Leenan elämää yli kolmekymmenellä eri roolilla. Esitys käsittelee elämänvalintoja, rakkautta ja katastrofeja humoristisen ja koskettavan näkemyksen kautta.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/aleksanterin-teatteri/luolamies/": {
 "theatre": "Aleksanterin teatteri",
@@ -515,11 +515,11 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanniksi ja suomeksi (Subtitle Mobile)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
-"desc": "Esityksessä käsitellään Britannian entisen pääministeri Margaret Thatcherin ja hotellityöläinen Linda Elliottin kohtaamista, kun muistisairauden kurittama Thatcher asuu Lontoon hotellissa. Näytelmä pohtii poliittisten päätösten vaikutusta yksittäisten ihmisten elämään.",
+"desc": "Vaikuttava uutuusdraama Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon The Ritz -hotellissa jouluna 2012. Esitys käsittelee poliittisten päätösten seurauksia yksittäisille ihmisille sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
 "dv": 2,
-"last": "2026-12-04"
+"last": "2026-12-12"
 },
 "/teatteri/aleksanterin-teatteri/kreivitar-amalien-draamakierros/": {
 "theatre": "Aleksanterin teatteri",
@@ -752,14 +752,14 @@
 "stage": "Silkkisali",
 "title": "Ikitähti – Annikki Tähden tarina",
 "genre": "Musikaali",
-"dur": 130,
-"inter": true,
+"dur": null,
+"inter": null,
 "lang": "suomi",
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/ikitahti-annikki-tahden-tarina/",
-"desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka käsittelee hänen uransa ja henkilökohtaisia muistojaan musiikin voiman kautta. Esityksessä kuullaan hänen rakastettuja iskelmäkappaleita kuten Muistatko Monrepos'n ja Kuningaskobra.",
+"desc": "Musiikkinäytelmä legendaarisen laulaja Annikki Tähden elämästä, joka tuo näyttämölle muistojen kauneutta ja hänen rakastettujen iskelmien kautta kulkevan matkan läpi muuttuvan Suomen. Esityksessä yhdistyvät riipaiseva henkilökuva taiteilijasta ja perheen tarina sydämenlämpimin tavoin.",
 "dv": 2,
-"last": "2026-12-08"
+"last": "2026-12-12"
 },
 "/teatteri/aleksanterin-teatteri/pyha-kolminaiseus-stand-up-show/": {
 "theatre": "Aleksanterin teatteri",
@@ -879,7 +879,7 @@
 "page": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/",
 "desc": "Tytär yrittää ymmärtää, mitä hänen isälleen Baballe on tapahtunut, kun tämä joutuu yhteiskunnallisen kriisiin uuden maan integroitumisen seurauksena. Näytelmä käsittelee identiteettiä, yhteenkuulumista ja häpeää työelämän murroksessa.",
 "dv": 2,
-"last": "2026-12-08"
+"last": "2026-12-12"
 },
 "/teatteri/kom-teatteri/naza/": {
 "theatre": "KOM-teatteri",
@@ -900,14 +900,14 @@
 "theatre": "Aleksanterin teatteri",
 "city": "Helsinki",
 "stage": "Aleksanterin teatteri",
-"title": "Stella x Tsuumi: PRIDGERTÖN",
+"title": "Stella x Tsuumi PRIDGERTÖN",
 "genre": "Komedia",
 "dur": 120,
 "inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/stella-x-tsuumi-pridgerton/",
-"desc": "Epävirallinen ja improvisoitu parodia suoratoistohitistä, jossa yhdistyvät romantiikka, juonittelu ja skandaali. Esityksessä esiintyvät näyttelijät, tanssijat ja muusikot luovat energisen ja yllättävän kokonaisuuden, joka vaihtelee joka esityksessä.",
+"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin ja musiikin kera. Jokainen esitys on oma itsenäinen kokonaisuutensa, jossa nähdään loistoa, tunteita ja täydellistä arvaamattomuutta.",
 "dv": 2,
 "last": "2026-12-10"
 },
@@ -1125,16 +1125,16 @@
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
 "stage": "Suuri näyttämö",
-"title": "Taru hohtavasta helmestä",
+"title": "Taru hohtavasta helmesta",
 "genre": "Lapsille",
 "dur": 135,
 "inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta",
-"desc": "Aili Somersalon teokseen perustuva draama, jossa seikkailijatonttu kohtaa mielikuvitusta ja teatterin taikaa täynnä olevat seikkailut. Esitys on suositeltu yli 6-vuotiaille.",
+"desc": "Aili Somersalon teokseen perustuva esitys Mestaritontun seikkailuista, joka täyttää näyttämön mielikuvituksen ja teatterin taialla. Suositellaan yli 6-vuotiaille.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-12"
 },
 "/teatteri/helsingin-kaupunginteatteri/alfred-backa-svenskfinlands-sista-satiriker/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -1162,9 +1162,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/lapin-faarao",
-"desc": "Esitys tutkii taiteilija Reidar Särestöniemen henkistä perintöä ja kutsuu esiin taiteen ja henkimaailman välistä liittoa. Illan ohjelmistoon kuuluu musiikkia, meditaatiota, tietovisaa ja yhteyttä henkimaailmaan.",
+"desc": "Esitys käsittelee taiteilija Reidar Särestöniemen henkistä perintöä ja kutsuu esiin taiteen sekä henkimaailman välistä iäikäistä liittoa. Illassa yhdistyvät musiikki, meditaatio, tarinankerronta ja runoilu epäsovinnaisen näyttämötaiteen muodossa.",
 "dv": 2,
-"last": "2026-11-16"
+"last": "2026-12-10"
 },
 "/teatteri/aleksanterin-teatteri/laura-haimila-ursula-herlin-pari-juttuu-k-18/": {
 "theatre": "Aleksanterin teatteri",
@@ -1194,7 +1194,7 @@
 "page": "https://hkt.fi/esitykset/no-no-2/",
 "desc": "no-no on Kenneth Kvarnströmin klassikkoteos nykytanssista, joka esitettiin ensimmäisen kerran 1996 ja juhlistaa nyt 30-vuotista elämäänsä. Teoksen intensiivinen likerituaali tasapainottelee äärimmäisen fyysisyyden ja sensuellisen runollisuuden välillä, ilmaisien itseään pelkän tanssin kautta.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-12"
 },
 "/teatteri/svenska-teatern/onko-taalla-kuuma/": {
 "theatre": "Svenska Teatern",
@@ -1209,7 +1209,7 @@
 "page": "https://svenskateatern.fi/repertoar/onko-taalla-kuuma/",
 "desc": "Anna Hultin esittää omakohtaisen monologin vaihdevuosista, joiden biologiaa ja historiaa hän käsittelee huumorin, tieteen ja Shakespearen avulla. Esitys on yhtä aikaa monologi ja manifest, joka valaisee vaihdevuosiin liittyviä kysymyksiä naisille ja miehille.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/svenska-teatern/blaue-frau-anstaller/": {
 "theatre": "Svenska Teatern",
@@ -1224,7 +1224,7 @@
 "page": "https://svenskateatern.fi/repertoar/blaue-frau-anstaller/",
 "desc": "Spekulatiivinen dokumentaariteatteriesitys, joka tutkii työmarkkinajärjestelmää ja siihen liittyviä kysymyksiä palkkatyöstä ja sen merkityksestä. Esityksessä käytetään case-tutkimuksia ja haastatteluja tuodakseen esiin yli 340 000 työnhakijan päivittäisen todellisuuden.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/aleksanterin-teatteri/bella-italia/": {
 "theatre": "Aleksanterin teatteri",
@@ -1250,11 +1250,11 @@
 "dur": 175,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
-"last": "2026-12-08"
+"last": "2026-12-12"
 },
 "/teatteri/suomen-kansallisteatteri/starman/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1349,11 +1349,11 @@
 "/teatteri/teatteri-vantaa/viirun-ja-pesosen-joulu/": {
 "theatre": "Teatteri Vantaa",
 "city": "Vantaa",
-"stage": "Teatteri Vantaa",
+"stage": "Silkkisali",
 "title": "Viirun ja Pesosen joulu",
 "genre": "Lapsille",
-"dur": 30,
-"inter": false,
+"dur": null,
+"inter": null,
 "lang": "suomi",
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/viirun-ja-pesosen-joulu/",
@@ -1364,15 +1364,15 @@
 "/teatteri/teatteri-vantaa/saikkua-kiitos-osa-2/": {
 "theatre": "Teatteri Vantaa",
 "city": "Vantaa",
-"stage": "Teatteri Vantaa",
+"stage": "Silkkisali",
 "title": "Saikkua, kiitos! OSA 2",
 "genre": "Komedia",
-"dur": 120,
-"inter": true,
+"dur": null,
+"inter": null,
 "lang": "suomi",
 "subs": null,
 "page": "https://teatterivantaa.fi/portfolio/saikkua-kiitos-osa-2/",
-"desc": "Huippusuositun trilogian toinen osa, joka syvennytään terveyskeskusten käytäville uusilla naurava-hermojen kutkuttavilla käänteillä. Esitykseen kuuluvat myös Ismo Leikolan räjäkkäät laulut.",
+"desc": "Huippusuositun trilogian toinen osa, joka jatko-osassa syvennytään terveyskeskusten käytäville uusien, nauruhermoja kutkuttavien käänteiden saattelemana. Esityksen huumorin kera kuuluvat Ismo Leikolan tekemät laulut.",
 "dv": 2,
 "last": "2026-12-09"
 },
@@ -1433,7 +1433,7 @@
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
 "desc": "Modernisoidun Liisa Ihmeellisessä maassa -version tapahtuu videopelimaailmassa, jossa sisarukset Liisa ja Leena joutuvat peliin ja kohtaavat erilaisia pelaajia ja pelihahmoja. Esitys sekoittaa klassikon uuteen ympäristöön, jossa virtuaalitodellisuden hallitsija Herttakuningatar asettaa Liisalle vaarallisia haasteita.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/svenska-teatern/topelius-och-teatern/": {
 "theatre": "Svenska Teatern",
@@ -1642,6 +1642,6 @@
 "page": "https://www.avoimetovet.fi/suomen-stand-up-club-syksylla-2026",
 "desc": "Jyväskyläläinen stand up -koomikko Mikko Vaismaa esittää improvisoinnilla täynnä olevaa, lämminhenkistä komiikkaa, jossa jokainen ilta on ainutlaatuinen ja yleisöä yllättävä. Esityksestä lähdetään nauramaan ja syvemmän ymmärryksen kanssa maailmaan.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-12"
 }
 }
