@@ -8,7 +8,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Imre Kertészin Nobel-palkitusta romaanista dramatisoidun teoksen keskiössä on kustannustoimittaja, joka etsii kadonnutta mestariteosta ja joutuu mysteerian myötä tutkimaan muistia, traumaa ja Euroopan historian katastrofeja. Esitys on monitasoinen näyttämöpalapeli, joka pohtii lopetuksia, alkuja ja historian sattumanvaraisuutta.",
 "dv": 2,
@@ -126,10 +126,10 @@
 "genre": "Draama",
 "dur": 145,
 "inter": true,
-"lang": "Ruotsi",
-"subs": "Suomeksi ja ruotsiksi Subtitle Mobile -mobiilisovelluksen kautta",
+"lang": "ruotsi",
+"subs": "suomeksi ja ruotsiksi Subtitle Mobile -sovelluksen kautta",
 "page": "https://hkt.fi/esitykset/de-obehoriga/",
-"desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä. Kun pelot kasvavat, esiin nousevat epäluulo, ahdistus ja vanhat naapurikonfliktit, kunnes kysymys siitä, mikä on totta ja mikä kuviteltua, rupeaa muokkaamaan heidän välejään.",
+"desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä, mikä herätää vanhoja naapuriristiriitoja ja kasvattaa pelkoja. Kun epäluulo ja ahdistus nousevat pintaan, näytelmä tutkii, kuinka helposti turvallisuuden tunne horjuu ja \"meistä\" tulee \"he\".",
 "dv": 2,
 "last": "2026-12-11"
 },
@@ -144,9 +144,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/kurtturuusut/",
-"desc": "Neljä seitsemänkymppistä leskinaista ystävystä lähtenevät rohkeasti etsimään rakkautta ja elämää täysillä. Esitys on lämminhenkinen komedia ystävyydestä, rakkaudesta ja ikääntymisestä.",
+"desc": "Neljä seitsemänkymppistä leskinaista ystävystä lähtenevät rohkeasti etsimään rakkautta ja elämää täysillä. Esitys on lämmin ylistys ystävyydestä, ikääntymisestä ja elämän iloista.",
 "dv": 2,
-"last": "2026-12-09"
+"last": "2026-12-14"
 },
 "/teatteri/helsingin-kaupunginteatteri/julia/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -157,11 +157,11 @@
 "dur": 160,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys sovelluksella suomeksi, ruotsiksi ja englanniksi (englanninkieliset laulut ilman tekstitystä tekijänoikeuksista johtuen)",
+"subs": "Tekstitys suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksella",
 "page": "https://hkt.fi/esitykset/julia/",
-"desc": "Uudelleen kertaileva Shakespearen klassikko, jossa Julia ottaa elämänsä omiin käsiinsä ja seikkailee energisesti 90- ja 2000-luvun alun pophittien soidessa. Musikaali yhdistää tutun rakkaustarinan räiskyvään moderniin esitykseen.",
+"desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
 "dv": 2,
-"last": "2026-12-11"
+"last": "2026-12-14"
 },
 "/teatteri/helsingin-kaupunginteatteri/kotijoukot/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -170,11 +170,11 @@
 "title": "Kotijoukot",
 "genre": "Komedia",
 "dur": 120,
-"inter": null,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/kotijoukot/",
-"desc": "Parisuhdekomedia, jossa utumaisen aviovaimon Anna pyrkii tuomaan piristystä vakavaksi käyneen suhteeseen miehensä Mikon kanssa. Naapurit järjestävät parille eliiittijoukkokoulutusleirin, mihin sekaantuvat erilaiset hahmot kuten sotilaskouluttaja ja poliisi.",
+"desc": "Parisuhdekomedia, jossa utuapuna olevan Annan ja järkevän Mikon liittoa yritetään pelastaa eliittijoukkokouluttajien pariskuntaleirin avulla. Seurauksena on sekava ja hauska seikkailu, johon sekaantuu naapurit, äiti ja poliisi.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -189,7 +189,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/",
-"desc": "Musiikkidraama Vesa-Matti Loirin elämästä ja hänen taiteestaan. Esitys kertoo, miten Loirista tuli koko Suomen kansan rakastama taiteilija, esitellen hänen tunnetuimpia roolihahmoja ja hänelle tärkeitä musiikkikappaleita.",
+"desc": "Musiikkidraama Vesa-Matti Loirin elämästä, joka kertoo kuinka hän tuli koko Suomen kansan rakastamaksi taiteilijaksi. Esityksessä käsitellään Loirin taiteellisen uran taustalla ollutta intohimoa, henkistä kamppailua ja hintaa, jonka rehellisyydestään maksoi.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -204,7 +204,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/elolliset/",
-"desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta. Esitys tutkii, kuinka länsimainen ihminen on ymmärtänyt voivansa pyyhkiä elävien kirjoista sekä yksittäisiä lajeja että kokonaisia elolajeja.",
+"desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta ja tutkii ihmisen kykyä pyyhkiä elollisia ja kokonaisia lajeja pois elävien kirjoista. Esitys tarkastelee imperialismin ja luonnonsuojelun historiaa sekä kysyy, mitkä meidän päivämme käsitykset voivat osoittautua tulevaisuudessa vääriksi.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -382,7 +382,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/kuningatar-leena/",
-"desc": "Kaksi näyttelijää esittää kuvitteellisen iskelmäkuningatar Leenan elämää yli kolmekymmenellä eri roolilla. Esitys käsittelee elämänvalintoja, rakkautta ja katastrofeja humoristisen ja koskettavan näkemyksen kautta.",
+"desc": "Kaksi näyttelijää esittää yli kolmekymmentä roolia kertoen kuvitteellisen iskelmäkuningatar Leenan elämästä täynnä iloja, suruja ja rakkauksia. Vauhdikkailla roolin vaihdoilla ja värikkäällä hahmogallerialla esitys käsittelee elämänvalintoja ja sitä, olemme ohjaksissa omasta elämästämme.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -397,9 +397,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/luolamies/",
-"desc": "Martti Suosalon stand up -komikkaesitys, joka tutkii miehen ja naisen välistä dynamiikkaa ja parisuhteita. Esitys on naurattanut ja itkettänyt yleisöä kahdenkymmenen vuoden ajan.",
+"desc": "Martti Suosalon stand up -komedia, joka tutkii parisuhteen dynamiikkaa miehen ja naisen välillä humoristisesti ja hellyttävästi. Esitys herättää oivalluksia tyypillisistä parisuhteista ja sopii katsottavaksi sekä yksin että yhdessä.",
 "dv": 2,
-"last": "2026-10-25"
+"last": "2026-12-13"
 },
 "/teatteri/aleksanterin-teatteri/pohjolan-naisen-luonto/": {
 "theatre": "Aleksanterin teatteri",
@@ -515,7 +515,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Vaikuttava uutuusdraama Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon The Ritz -hotellissa jouluna 2012. Esitys käsittelee poliittisten päätösten seurauksia yksittäisille ihmisille sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
 "dv": 2,
@@ -532,9 +532,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/kreivitar-amalien-draamakierrokset/",
-"desc": "Kreivitär Amalie kierrättää yleisöä tunnin ajan Aleksanterin teatterissa ja kertoo teatterinsa historiasta sekä omasta elämästään Saksassa, Venäjällä ja Suomessa. Esityksessä kuullaan myös Amalien laulanta.",
+"desc": "Yksittäinen näyttelijä esittää kreivitär Amalien roolia ja kierrättää yleisöä tunnin ajan Aleksanterin teatterissa kertoillen teatterin historiasta sekä kreivitären elämästä Saksassa, Venäjällä ja Suomessa. Esitykseen sisältyy myös laulantaa.",
 "dv": 2,
-"last": "2026-11-15"
+"last": "2026-12-13"
 },
 "/teatteri/aleksanterin-teatteri/greta-tuotanto-sorkka-svengaa/": {
 "theatre": "Aleksanterin teatteri",
@@ -877,7 +877,7 @@
 "lang": "Ruotsi",
 "subs": "Suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksen kautta",
 "page": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/",
-"desc": "Tytär yrittää ymmärtää, mitä hänen isälleen Baballe on tapahtunut, kun tämä joutuu yhteiskunnallisen kriisiin uuden maan integroitumisen seurauksena. Näytelmä käsittelee identiteettiä, yhteenkuulumista ja häpeää työelämän murroksessa.",
+"desc": "Näytelmä käsittelee tytären yritystä ymmärtää, mitä hänen isälleen Baballe tapahtui, kun tämä joutui yhteiskuntaan, johon ei kuulunut. Esitys käsittelee identiteettiä, yhteenkuulumista, häpeää ja työelämän murroksia.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -907,7 +907,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/stella-x-tsuumi-pridgerton/",
-"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin ja musiikin kera. Jokainen esitys on oma itsenäinen kokonaisuutensa, jossa nähdään loistoa, tunteita ja täydellistä arvaamattomuutta.",
+"desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt epävirallinen improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin, musiikin ja huumorin kera. Jokainen esitys on oma itsenäinen ja arvaamaton kokonaisuutensa.",
 "dv": 2,
 "last": "2026-12-10"
 },
@@ -997,7 +997,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/",
-"desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja Ville-tontusta, joka päättää antaa Joulupukille lahjan jokaisena päivänä ennen joulua. Hauska ja lämminhenkinen joulusatu pienille teatteri-ystäville.",
+"desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja tontusta Villestä, joka päättää antaa Joulupukille lahjan joka päivä ennen joulua. Hauska seikkailu Korvatunturilla, jossa tempaukset tuovat joulumielen.",
 "dv": 2,
 "last": "2026-12-10"
 },
@@ -1192,7 +1192,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/no-no-2/",
-"desc": "no-no on Kenneth Kvarnströmin klassikkoteos nykytanssista, joka esitettiin ensimmäisen kerran 1996 ja juhlistaa nyt 30-vuotista elämäänsä. Teoksen intensiivinen likerituaali tasapainottelee äärimmäisen fyysisyyden ja sensuellisen runollisuuden välillä, ilmaisien itseään pelkän tanssin kautta.",
+"desc": "Kenneth Kvarnströmin klassikkoteos on intensiivinen nykytanssiteos, joka tasapainoilee äärimmäisen fyysisyyden ja sensuelliin runollisuuden välillä. Esitys avautuu liikerituaalina, joka puhuttelee sekä kehoa että sielua.",
 "dv": 2,
 "last": "2026-12-12"
 },
@@ -1254,7 +1254,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-14"
 },
 "/teatteri/suomen-kansallisteatteri/starman/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1431,9 +1431,9 @@
 "lang": "suomi",
 "subs": "Viittomakielen tulkkaus saatavilla lauantaina 12.12. klo 12",
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
-"desc": "Modernisoidun Liisa Ihmeellisessä maassa -version tapahtuu videopelimaailmassa, jossa sisarukset Liisa ja Leena joutuvat peliin ja kohtaavat erilaisia pelaajia ja pelihahmoja. Esitys sekoittaa klassikon uuteen ympäristöön, jossa virtuaalitodellisuden hallitsija Herttakuningatar asettaa Liisalle vaarallisia haasteita.",
+"desc": "Modernin tulkinnan Lewis Carrollin klassikkosta, jossa sisarukset Liisa ja Leena joutuvat Wonderland-videopeliä pelaamaan. Pelimaailmassa he kohtaavat erilaisia hahmoja ja joustavat Herttakuningattaren hallitsemaan virtuaalitodellisuuteen.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-14"
 },
 "/teatteri/svenska-teatern/topelius-och-teatern/": {
 "theatre": "Svenska Teatern",
@@ -1625,7 +1625,7 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/christoffer-strandberg-kansanmies/",
-"desc": "Christoffer Strandbergin stand-up komiikkashow, jossa nauretaan vallan huipulle nousemiselle ja sieltä putoamiselle. Esityksessä yhdistyvät stand-up, musiikki ja hahmot, joilla viihdytään enemmistöistä vähemmistöihin, poliitikoista viihdemaailman tähtiin.",
+"desc": "Christoffer Strandbergin komediashow, jossa stand-upin, musiikin ja hahmojen avulla nauretaan vallankäytölle, poliittikoille ja viihdemaailmalle. Esitys sekoittaa huumoria, musiikkia ja hahmoleikkejä politiikan ja vallan tematiikasta.",
 "dv": 2,
 "last": "2026-12-11"
 },
@@ -1658,5 +1658,20 @@
 "desc": "Luciaamuliainen, jossa Suomen Lucia esittelee luciainspiroitua ohjelmaa ja musiikkia. Tapahtumaan kuuluu myös glögin tarjoilu foajéessa.",
 "dv": 2,
 "last": "2026-12-13"
+},
+"/teatteri/aleksanterin-teatteri/alkaa-nayttaa-joululta-tamara-rasmussen-opiston-ja-jazz-poin/": {
+"theatre": "Aleksanterin teatteri",
+"city": "Helsinki",
+"stage": "Aleksanterin teatteri",
+"title": "Alkaa näyttää joululta – Tamara Rasmussen Opiston ja Jazz-Pointin tanssinäytös",
+"genre": "Lapsille",
+"dur": null,
+"inter": null,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.aleksanterinteatteri.fi/naytelma/alkaa-nayttaa-joululta/",
+"desc": "Koko perheen tanssinäytös, jossa Tamara Rasmussen Opiston oppilaista ja Jazz-Point-tanssijoista koostuva ryhmä esittää jouluteemaisen tanssinäytöksen.",
+"dv": 2,
+"last": "2026-12-14"
 }
 }
