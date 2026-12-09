@@ -8,7 +8,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Imre Kertészin Nobel-palkitusta romaanista dramatisoidun teoksen keskiössä on kustannustoimittaja, joka etsii kadonnutta mestariteosta ja joutuu mysteerian myötä tutkimaan muistia, traumaa ja Euroopan historian katastrofeja. Esitys on monitasoinen näyttämöpalapeli, joka pohtii lopetuksia, alkuja ja historian sattumanvaraisuutta.",
 "dv": 2,
@@ -176,7 +176,7 @@
 "page": "https://hkt.fi/esitykset/kotijoukot/",
 "desc": "Parisuhdekomedia, jossa utuapuna olevan Annan ja järkevän Mikon liittoa yritetään pelastaa eliittijoukkokouluttajien pariskuntaleirin avulla. Seurauksena on sekava ja hauska seikkailu, johon sekaantuu naapurit, äiti ja poliisi.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-15"
 },
 "/teatteri/helsingin-kaupunginteatteri/nauravan-kulkurin-tarina/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -191,7 +191,7 @@
 "page": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/",
 "desc": "Musiikkidraama Vesa-Matti Loirin elämästä, joka kertoo kuinka hän tuli koko Suomen kansan rakastamaksi taiteilijaksi. Esityksessä käsitellään Loirin taiteellisen uran taustalla ollutta intohimoa, henkistä kamppailua ja hintaa, jonka rehellisyydestään maksoi.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-15"
 },
 "/teatteri/helsingin-kaupunginteatteri/elolliset/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -340,7 +340,7 @@
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
 "desc": "",
-"last": "2026-12-11"
+"last": "2026-12-12"
 },
 "/teatteri/teatteri-jurkka/vayla/": {
 "theatre": "Teatteri Jurkka",
@@ -515,7 +515,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanniksi ja suomeksi (Subtitle Mobile)",
+"subs": "englanti ja suomi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Vaikuttava uutuusdraama Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon The Ritz -hotellissa jouluna 2012. Esitys käsittelee poliittisten päätösten seurauksia yksittäisille ihmisille sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
 "dv": 2,
@@ -999,7 +999,7 @@
 "page": "https://hkt.fi/esitykset/12-lahjaa-joulupukille/",
 "desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja tontusta Villestä, joka päättää antaa Joulupukille lahjan joka päivä ennen joulua. Hauska seikkailu Korvatunturilla, jossa tempaukset tuovat joulumielen.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-15"
 },
 "/teatteri/suomen-kansallisteatteri/timo-tuominen-rendez-vous-avec-brel/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1125,16 +1125,16 @@
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
 "stage": "Suuri näyttämö",
-"title": "Taru hohtavasta helmestä",
+"title": "Taru hohtavasta helmesta",
 "genre": "Lapsille",
 "dur": 135,
 "inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta",
-"desc": "Aili Somersalon teokseen perustuva tarina mestaritontun seikkailuista, joka täyttää näyttämön mielikuvituksen ja teatterin taialla. Esitys on suositeltu yli 6-vuotiaille.",
+"desc": "Aili Somersalon teokseen perustuva esitys Mestaritontun seikkailuista, joka täyttää näyttämön mielikuvituksen ja teatterin taialla. Suositellaan yli 6-vuotiaille.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-15"
 },
 "/teatteri/helsingin-kaupunginteatteri/alfred-backa-svenskfinlands-sista-satiriker/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -1194,7 +1194,7 @@
 "page": "https://hkt.fi/esitykset/no-no-2/",
 "desc": "Kenneth Kvarnströmin klassikkoteos on intensiivinen nykytanssiteos, joka tasapainoilee äärimmäisen fyysisyyden ja sensuelliin runollisuuden välillä. Esitys avautuu liikerituaalina, joka puhuttelee sekä kehoa että sielua.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-15"
 },
 "/teatteri/svenska-teatern/onko-taalla-kuuma/": {
 "theatre": "Svenska Teatern",
@@ -1224,7 +1224,7 @@
 "page": "https://svenskateatern.fi/repertoar/blaue-frau-anstaller/",
 "desc": "Spekulatiivinen dokumentaariteatteriesitys, joka tutkii työmarkkinajärjestelmää ja siihen liittyviä kysymyksiä palkkatyöstä ja sen merkityksestä. Esityksessä käytetään case-tutkimuksia ja haastatteluja tuodakseen esiin yli 340 000 työnhakijan päivittäisen todellisuuden.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-15"
 },
 "/teatteri/aleksanterin-teatteri/bella-italia/": {
 "theatre": "Aleksanterin teatteri",
@@ -1254,7 +1254,7 @@
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
 "desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
 "dv": 2,
-"last": "2026-12-14"
+"last": "2026-12-15"
 },
 "/teatteri/suomen-kansallisteatteri/starman/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1433,7 +1433,7 @@
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
 "desc": "Modernin tulkinnan Lewis Carrollin klassikkosta, jossa sisarukset Liisa ja Leena joutuvat Wonderland-videopeliä pelaamaan. Pelimaailmassa he kohtaavat erilaisia hahmoja ja joustavat Herttakuningattaren hallitsemaan virtuaalitodellisuuteen.",
 "dv": 2,
-"last": "2026-12-14"
+"last": "2026-12-15"
 },
 "/teatteri/svenska-teatern/topelius-och-teatern/": {
 "theatre": "Svenska Teatern",
@@ -1446,9 +1446,9 @@
 "lang": "ruotsi",
 "subs": null,
 "page": "https://svenskateatern.fi/repertoar/topelius-och-teatern/",
-"desc": "Historiallinen opastettu kierros Svenska Teatterissa, jossa näyttelijä Simon Häger esittää kirjailija Zacharias Topeliusta ja johdattaa yleisöä teatterin värikästä menneisyyttä ja 1860-luvun tapahtumia läpi.",
+"desc": "Historiallinen kiertoajelu Svenska Teatterissa, jossa näyttelijä Simon Häger esittää kirjailija Zacharias Topeliusta ja opastaa yleisöä teatterin värikäisen historian läpi. Topelius, joka oli perustanut teatterin, toimii oppaana kertoen anekdootteja ja vastaten kysymyksiin teatterin menneisyydestä.",
 "dv": 2,
-"last": "2026-12-01"
+"last": "2026-12-15"
 },
 "/teatteri/teatteri-avoimet-ovet/sutela-salminen-stand-up/": {
 "theatre": "Teatteri Avoimet Ovet",
@@ -1521,9 +1521,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.q-teatteri.fi/esitykset/aukeema---nayttamoessee",
-"desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumiin mahdollisuuksia, keskittyen läsnäoloon, luopumiseen ja krooniseen kipuun. Kolmen näyttelijän kautta avautuva teos kysyy, mitä pidämme esittämisen arvoisena.",
+"desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumista kolmen näyttelijän kautta, käsitellen läsnäoloa ja luopumista yhteisen ja yksityisen rajapinnoilla. Työ jatkaa taiteellista tutkimusta kroonisen kivun, pitkäaikaissairauden ja pystyvyyden teemoista.",
 "dv": 2,
-"last": "2026-12-10"
+"last": "2026-12-15"
 },
 "/teatteri/teatteri-vantaa/saiturin-joulu/": {
 "theatre": "Teatteri Vantaa",
@@ -1597,7 +1597,7 @@
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
 "desc": "",
-"last": "2026-12-07"
+"last": "2026-12-15"
 },
 "/teatteri/zodiak-uuden-tanssin-keskus/zodiak-laboratory-tuulia-soininen/": {
 "theatre": "Zodiak – Uuden tanssin keskus",
