@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-09T19:19+02:00",
-"from": "2026-12-09",
-"to": "2026-12-15",
+"updated": "2026-12-10T20:53+02:00",
+"from": "2026-12-10",
+"to": "2026-12-16",
 "productions": {
 "suomen-kansallisteat-lady-t": {
 "theatre": "Suomen Kansallisteatteri",
@@ -12,23 +12,9 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Vaikuttava uutuusdraama Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon The Ritz -hotellissa jouluna 2012. Esitys käsittelee poliittisten päätösten seurauksia yksittäisille ihmisille sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
-"dv": 2
-},
-"suomen-kansallisteat-lopetus": {
-"theatre": "Suomen Kansallisteatteri",
-"city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "Lopetus",
-"genre": "Draama",
-"dur": 170,
-"inter": true,
-"lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
-"page": "https://www.kansallisteatteri.fi/esitys/lopetus",
-"desc": "Imre Kertészin Nobel-palkitusta romaanista dramatisoidun teoksen keskiössä on kustannustoimittaja, joka etsii kadonnutta mestariteosta ja joutuu mysteerian myötä tutkimaan muistia, traumaa ja Euroopan historian katastrofeja. Esitys on monitasoinen näyttämöpalapeli, joka pohtii lopetuksia, alkuja ja historian sattumanvaraisuutta.",
 "dv": 2
 },
 "suomen-kansallisteat-mirdja": {
@@ -87,18 +73,18 @@
 "desc": "Kristian Smedsin uusi anarkistinen komedia, jossa kuusi suomalaista naista valitaan tosi-tv-tuotannon tähdiksi viidakkoon. Esitys yhdistää tosi-tv-teatteria, kilpailutehtäviä ja absurdia huumoria Keravalle rakennettuun teollisuushallin viidakkoon.",
 "dv": 2
 },
-"suomen-kansallisteat-viides-askel": {
+"suomen-kansallisteat-lapin-faarao": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
-"stage": "Taivassali",
-"title": "Viides askel",
-"genre": "Komedia",
+"stage": "Suuri näyttämö",
+"title": "Lapin Faarao",
+"genre": "Draama",
 "dur": 90,
-"inter": false,
+"inter": null,
 "lang": "suomi",
 "subs": null,
-"page": "https://www.kansallisteatteri.fi/esitys/viides-askel",
-"desc": "Kahden miehen, toipuvien alkoholistien Lukan ja Jarmon, välinen kohtaaminen AA-ohjelmassa johtaa moraaliseen itsetutkiskeluun ja vertaistuen muuttumiseen ironian välineeksi. Näytelmä käsittelee yksinäisyyttä, epätoivoa ja ihmisen heikkouksia mustalla huumorilla.",
+"page": "https://www.kansallisteatteri.fi/esitys/lapin-faarao",
+"desc": "Esitys käsittelee taiteilija Reidar Särestöniemen henkistä perintöä ja kutsuu esiin taiteen sekä henkimaailman välistä yhteyttä. Illassa yhdistyvät musiikki, meditaatio, tarinankerronta ja runoilija ilmaisu.",
 "dv": 2
 },
 "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille": {
@@ -115,20 +101,6 @@
 "desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja tontusta Villestä, joka päättää antaa Joulupukille lahjan joka päivä ennen joulua. Hauska seikkailu Korvatunturilla, jossa tempaukset tuovat joulumielen.",
 "dv": 2
 },
-"helsingin-kaupungint-kotijoukot": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Arena-näyttämö",
-"title": "Kotijoukot",
-"genre": "Komedia",
-"dur": 120,
-"inter": true,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/kotijoukot/",
-"desc": "Parisuhdekomedia, jossa utuapuna olevan Annan ja järkevän Mikon liittoa yritetään pelastaa eliittijoukkokouluttajien pariskuntaleirin avulla. Seurauksena on sekava ja hauska seikkailu, johon sekaantuu naapurit, äiti ja poliisi.",
-"dv": 2
-},
 "helsingin-kaupungint-liisa-pelimaassa": {
 "theatre": "Helsingin Kaupunginteatteri",
 "city": "Helsinki",
@@ -141,34 +113,6 @@
 "subs": "Viittomakielen tulkkaus saatavilla lauantaina 12.12. klo 12",
 "page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
 "desc": "Modernin tulkinnan Lewis Carrollin klassikkosta, jossa sisarukset Liisa ja Leena joutuvat Wonderland-videopeliä pelaamaan. Pelimaailmassa he kohtaavat erilaisia hahmoja ja joustavat Herttakuningattaren hallitsemaan virtuaalitodellisuuteen.",
-"dv": 2
-},
-"helsingin-kaupungint-kurtturuusut": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "Kurtturuusut",
-"genre": "Komedia",
-"dur": 155,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/kurtturuusut/",
-"desc": "Neljä seitsemänkymppistä leskinaista ystävystä lähtenevät rohkeasti etsimään rakkautta ja elämää täysillä. Esitys on lämmin ylistys ystävyydestä, ikääntymisestä ja elämän iloista.",
-"dv": 2
-},
-"helsingin-kaupungint-julia": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Suuri näyttämö",
-"title": "& Julia",
-"genre": "Musikaali",
-"dur": 160,
-"inter": true,
-"lang": "suomi",
-"subs": "Tekstitys suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksella",
-"page": "https://hkt.fi/esitykset/julia/",
-"desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
 "dv": 2
 },
 "helsingin-kaupungint-no-no": {
@@ -199,6 +143,20 @@
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta ja tutkii ihmisen kykyä pyyhkiä elollisia ja kokonaisia lajeja pois elävien kirjoista. Esitys tarkastelee imperialismin ja luonnonsuojelun historiaa sekä kysyy, mitkä meidän päivämme käsitykset voivat osoittautua tulevaisuudessa vääriksi.",
 "dv": 2
 },
+"helsingin-kaupungint-kotijoukot": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Arena-näyttämö",
+"title": "Kotijoukot",
+"genre": "Komedia",
+"dur": 120,
+"inter": true,
+"lang": "suomi",
+"subs": null,
+"page": "https://hkt.fi/esitykset/kotijoukot/",
+"desc": "Parisuhdekomedia, jossa utuapuna olevan Annan ja järkevän Mikon liittoa yritetään pelastaa eliittijoukkokouluttajien pariskuntaleirin avulla. Seurauksena on sekava ja hauska seikkailu, johon sekaantuu naapurit, äiti ja poliisi.",
+"dv": 2
+},
 "helsingin-kaupungint-de-obehoriga": {
 "theatre": "Helsingin Kaupunginteatteri",
 "city": "Helsinki",
@@ -211,6 +169,20 @@
 "subs": "suomeksi ja ruotsiksi Subtitle Mobile -sovelluksen kautta",
 "page": "https://hkt.fi/esitykset/de-obehoriga/",
 "desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä, mikä herätää vanhoja naapuriristiriitoja ja kasvattaa pelkoja. Kun epäluulo ja ahdistus nousevat pintaan, näytelmä tutkii, kuinka helposti turvallisuuden tunne horjuu ja \"meistä\" tulee \"he\".",
+"dv": 2
+},
+"helsingin-kaupungint-julia": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Suuri näyttämö",
+"title": "& Julia",
+"genre": "Musikaali",
+"dur": 160,
+"inter": true,
+"lang": "suomi",
+"subs": "Tekstitys suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksella",
+"page": "https://hkt.fi/esitykset/julia/",
+"desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
 "dv": 2
 },
 "helsingin-kaupungint-christoffer-strandberg-kansanmies": {
@@ -253,6 +225,20 @@
 "subs": "Suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksen kautta",
 "page": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/",
 "desc": "Näytelmä käsittelee tytären yritystä ymmärtää, mitä hänen isälleen Baballe tapahtui, kun tämä joutui yhteiskuntaan, johon ei kuulunut. Esitys käsittelee identiteettiä, yhteenkuulumista, häpeää ja työelämän murroksia.",
+"dv": 2
+},
+"helsingin-kaupungint-kurtturuusut": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Pieni näyttämö",
+"title": "Kurtturuusut",
+"genre": "Komedia",
+"dur": 155,
+"inter": null,
+"lang": "suomi",
+"subs": null,
+"page": "https://hkt.fi/esitykset/kurtturuusut/",
+"desc": "Neljä seitsemänkymppistä leskinaista ystävystä lähtenevät rohkeasti etsimään rakkautta ja elämää täysillä. Esitys on lämmin ylistys ystävyydestä, ikääntymisestä ja elämän iloista.",
 "dv": 2
 },
 "svenska-teatern-blaue-frau-anstaller": {
@@ -353,32 +339,6 @@
 "desc": "Esitys tutkii näyttämön ihmiskuvaa ja näyttelijän ruumista kolmen näyttelijän kautta, käsitellen läsnäoloa ja luopumista yhteisen ja yksityisen rajapinnoilla. Työ jatkaa taiteellista tutkimusta kroonisen kivun, pitkäaikaissairauden ja pystyvyyden teemoista.",
 "dv": 2
 },
-"teatteri-jurkka-keuhkot": {
-"theatre": "Teatteri Jurkka",
-"city": "Helsinki",
-"stage": "Teatteri Jurkka",
-"title": "Keuhkot",
-"genre": "Draama",
-"dur": null,
-"inter": null,
-"lang": null,
-"subs": null,
-"page": "https://www.jurkka.fi/kalenteri/",
-"desc": ""
-},
-"teatteri-jurkka-mita-tapahtui-oliverille": {
-"theatre": "Teatteri Jurkka",
-"city": "Helsinki",
-"stage": "Teatteri Jurkka",
-"title": "Mitä tapahtui Oliverille?",
-"genre": "Draama",
-"dur": null,
-"inter": null,
-"lang": null,
-"subs": null,
-"page": "https://www.jurkka.fi/kalenteri/",
-"desc": ""
-},
 "aleksanterin-teatter-kreivitar-amalien-draamakierros": {
 "theatre": "Aleksanterin teatteri",
 "city": "Helsinki",
@@ -435,18 +395,32 @@
 "desc": "Stella Polariksen ja Tanssiteatteri Tsuumin yhteistyönä syntynyt epävirallinen improvisoitu parodia suoratoistohitistä, jossa romantiikka, juonittelu ja skandaali kietoutuvat yhteen tanssin, musiikin ja huumorin kera. Jokainen esitys on oma itsenäinen ja arvaamaton kokonaisuutensa.",
 "dv": 2
 },
-"aleksanterin-teatter-alkaa-nayttaa-joululta-tamara-rasmussen-opiston-ja-jazz-poin": {
+"aleksanterin-teatter-greta-tuotanto-sorkka-svengaa": {
 "theatre": "Aleksanterin teatteri",
 "city": "Helsinki",
 "stage": "Aleksanterin teatteri",
-"title": "Alkaa näyttää joululta – Tamara Rasmussen Opiston ja Jazz-Pointin tanssinäytös",
+"title": "Greta Tuotanto: Sörkka svengaa",
+"genre": "Musikaali",
+"dur": null,
+"inter": null,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.aleksanterinteatteri.fi/naytelma/greta-tuotanto-sorkka-svengaa/",
+"desc": "Musiikkinäytelmä 1920-luvun Helsingistä kieltolain ajalta, jossa ravintola Paraatiisissa kohtaavat salakuljettajat, modernit jatsitytöt ja nuori Mika Waltari. Esityksessä kerrotaan tarinoita rakkaudesta, seikkailuista ja stadin slangin käytöstä.",
+"dv": 2
+},
+"aleksanterin-teatter-alkaa-nayttaa-joululta": {
+"theatre": "Aleksanterin teatteri",
+"city": "Helsinki",
+"stage": "Aleksanterin teatteri",
+"title": "Alkaa näyttää joululta",
 "genre": "Lapsille",
 "dur": null,
 "inter": null,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/alkaa-nayttaa-joululta/",
-"desc": "Koko perheen tanssinäytös, jossa Tamara Rasmussen Opiston oppilaista ja Jazz-Point-tanssijoista koostuva ryhmä esittää jouluteemaisen tanssinäytöksen.",
+"desc": "Koko perheen tanssinäytös, jossa esiintyvät Tamara Rasmussen Opiston kaiken ikäiset oppilaat ja Jazz-Point. Joulun teemaan sopiva tanssinäytös.",
 "dv": 2
 },
 "zodiak-uuden-tanssin-imperial-stage": {
@@ -461,20 +435,6 @@
 "subs": null,
 "page": "https://www.zodiak.fi/fi/ohjelmisto/imperial-stage",
 "desc": "Marika Peuran koreografinen teos tutkii imperiumin ytimessä olevaa ruumista ja imperialistisen elämäntavan ristiriitoja. Esitys syventyy siihen, kuinka järjestelmät muovaavat ajatuksiamme ja halujamme sekä reflektoi taiteilijan sosiopoliittista asemaa.",
-"dv": 2
-},
-"teatteri-vantaa-saikkua-kiitos-osa-2": {
-"theatre": "Teatteri Vantaa",
-"city": "Vantaa",
-"stage": "Silkkisali",
-"title": "Saikkua, kiitos! OSA 2",
-"genre": "Komedia",
-"dur": null,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://teatterivantaa.fi/portfolio/saikkua-kiitos-osa-2/",
-"desc": "Huippusuositun trilogian toinen osa, joka jatko-osassa syvennytään terveyskeskusten käytäville uusien, nauruhermoja kutkuttavien käänteiden saattelemana. Esityksen huumorin kera kuuluvat Ismo Leikolan tekemät laulut.",
 "dv": 2
 },
 "teatteri-vantaa-viirun-ja-pesosen-joulu": {
@@ -507,103 +467,6 @@
 }
 },
 "showings": [
-{
-"p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
-"date": "2026-12-09",
-"time": "10.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028600/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-kotijoukot",
-"date": "2026-12-09",
-"time": "13.00",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462592/?affiliate=HKK&language=fi"
-},
-{
-"p": "q-teatteri-aukeema-nayttamoessee",
-"date": "2026-12-09",
-"time": "18.00",
-"price": null,
-"avail": "unknown",
-"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
-},
-{
-"p": "aleksanterin-teatter-stella-x-tsuumi-pridgerton",
-"date": "2026-12-09",
-"time": "18.30",
-"price": null,
-"avail": "unknown",
-"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2150"
-},
-{
-"p": "helsingin-kaupungint-julia",
-"date": "2026-12-09",
-"time": "18.30",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985497/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-kurtturuusut",
-"date": "2026-12-09",
-"time": "18.30",
-"price": null,
-"avail": "many",
-"url": "https://www.lippu.fi/event/kurtturuusut-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21458580/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-liisa-pelimaassa",
-"date": "2026-12-09",
-"time": "18.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030862/?affiliate=HKK&language=fi"
-},
-{
-"p": "kom-teatteri-poiskatsojat",
-"date": "2026-12-09",
-"time": "18.30",
-"price": 46,
-"avail": "unknown",
-"url": "https://kom.lippu.fi/webshop/webticket/shop?production=70"
-},
-{
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-12-09",
-"time": "18.30",
-"price": 48,
-"avail": "few",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645939/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-viides-askel",
-"date": "2026-12-09",
-"time": "18.30",
-"price": 42,
-"avail": "few",
-"url": "https://www.lippu.fi/event/viides-askel-suomen-kansallisteatteri-21645835/?affiliate=ADV&language=fi"
-},
-{
-"p": "teatteri-vantaa-saikkua-kiitos-osa-2",
-"date": "2026-12-09",
-"time": "18.30",
-"price": null,
-"avail": "unknown",
-"url": "https://teatterivantaa.fi/portfolio/saikkua-kiitos-osa-2/",
-"note": "K18-tilaisuus"
-},
-{
-"p": "zodiak-uuden-tanssin-imperial-stage",
-"date": "2026-12-09",
-"time": "19.00",
-"price": 16,
-"avail": "unknown",
-"url": "https://tix.zodiak.fi/fi/buyingflow/tickets/15876/"
-},
 {
 "p": "teatteri-vantaa-viirun-ja-pesosen-joulu",
 "date": "2026-12-10",
@@ -641,8 +504,9 @@
 "date": "2026-12-10",
 "time": "13.00",
 "price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618749/?affiliate=HKK&language=fi"
+"avail": "few",
+"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618749/?affiliate=HKK&language=fi",
+"seats": 12
 },
 {
 "p": "q-teatteri-aukeema-nayttamoessee",
@@ -710,28 +574,12 @@
 "url": "https://kom.lippu.fi/webshop/webticket/shop?production=70"
 },
 {
-"p": "svenska-teatern-anglagard",
+"p": "suomen-kansallisteat-lapin-faarao",
 "date": "2026-12-10",
 "time": "18.30",
-"price": null,
+"price": 42,
 "avail": "few",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12264/9190/"
-},
-{
-"p": "svenska-teatern-blaue-frau-anstaller",
-"date": "2026-12-10",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9564/"
-},
-{
-"p": "svenska-teatern-onko-taalla-kuuma",
-"date": "2026-12-10",
-"time": "19.00",
-"price": null,
-"avail": "few",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9404/"
+"url": "https://www.lippu.fi/event/lapin-faarao-helsinki-suomen-kansallisteatteri-21691778/?affiliate=ADV&language=fi"
 },
 {
 "p": "zodiak-uuden-tanssin-imperial-stage",
@@ -782,14 +630,6 @@
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030858/?affiliate=HKK&language=fi"
 },
 {
-"p": "suomen-kansallisteat-lopetus",
-"date": "2026-12-11",
-"time": "18.30",
-"price": 49,
-"avail": "few",
-"url": "https://www.lippu.fi/event/lopetus-suomen-kansallisteatteri-21645844/?affiliate=ADV&language=fi"
-},
-{
 "p": "suomen-kansallisteat-viidakon-villit-naiset",
 "date": "2026-12-11",
 "time": "18.30",
@@ -828,14 +668,6 @@
 "price": null,
 "avail": "many",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9405/"
-},
-{
-"p": "teatteri-jurkka-keuhkot",
-"date": "2026-12-11",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
 },
 {
 "p": "helsingin-kaupungint-liisa-pelimaassa",
@@ -902,14 +734,6 @@
 "url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2192"
 },
 {
-"p": "teatteri-jurkka-keuhkot",
-"date": "2026-12-12",
-"time": "14.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
-},
-{
 "p": "teatteri-vantaa-ikitahti-annikki-tahden-tarina",
 "date": "2026-12-12",
 "time": "14.00",
@@ -923,7 +747,7 @@
 "date": "2026-12-12",
 "time": "16.00",
 "price": null,
-"avail": "sold",
+"avail": "few",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9406/"
 },
 {
@@ -991,14 +815,6 @@
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9566/"
 },
 {
-"p": "teatteri-jurkka-mita-tapahtui-oliverille",
-"date": "2026-12-12",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
-},
-{
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-12",
 "time": "19.30",
@@ -1055,7 +871,7 @@
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030864/?affiliate=HKK&language=fi"
 },
 {
-"p": "aleksanterin-teatter-alkaa-nayttaa-joululta-tamara-rasmussen-opiston-ja-jazz-poin",
+"p": "aleksanterin-teatter-alkaa-nayttaa-joululta",
 "date": "2026-12-14",
 "time": "19.00",
 "price": null,
@@ -1074,17 +890,17 @@
 "p": "svenska-teatern-topelius-och-teatern",
 "date": "2026-12-15",
 "time": "17.00",
-"price": 16.0,
+"price": null,
 "avail": "sold",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12017/9451/"
 },
 {
-"p": "q-teatteri-aukeema-nayttamoessee",
+"p": "aleksanterin-teatter-greta-tuotanto-sorkka-svengaa",
 "date": "2026-12-15",
-"time": "18.00",
+"time": "18.30",
 "price": null,
 "avail": "unknown",
-"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
+"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2114"
 },
 {
 "p": "helsingin-kaupungint-kotijoukot",
@@ -1135,20 +951,108 @@
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9567/"
 },
 {
-"p": "teatteri-jurkka-mita-tapahtui-oliverille",
-"date": "2026-12-15",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
-},
-{
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-15",
 "time": "19.30",
 "price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618750/?affiliate=HKK&language=fi"
+},
+{
+"p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
+"date": "2026-12-16",
+"time": "10.00",
+"price": null,
+"avail": "sold",
+"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028603/?affiliate=HKK&language=fi"
+},
+{
+"p": "q-teatteri-aukeema-nayttamoessee",
+"date": "2026-12-16",
+"time": "18.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
+},
+{
+"p": "aleksanterin-teatter-greta-tuotanto-sorkka-svengaa",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "unknown",
+"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2115"
+},
+{
+"p": "helsingin-kaupungint-kotijoukot",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "few",
+"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462595/?affiliate=HKK&language=fi"
+},
+{
+"p": "helsingin-kaupungint-liisa-pelimaassa",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "few",
+"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030866/?affiliate=HKK&language=fi"
+},
+{
+"p": "helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "many",
+"url": "https://www.lippu.fi/event/nar-baba-faller-i-poolen-ar-kl-23-47-helsingin-kaupunginteatteri-lilla-teatern-22019578/?affiliate=HKK&language=fi"
+},
+{
+"p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "few",
+"url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426654/?affiliate=HKK&language=fi"
+},
+{
+"p": "suomen-kansallisteat-lady-t",
+"date": "2026-12-16",
+"time": "18.30",
+"price": 49,
+"avail": "many",
+"url": "https://www.lippu.fi/event/lady-t-pieni-nayttamo-suomen-kansallisteatteri-22026003/?affiliate=ADV&language=fi"
+},
+{
+"p": "suomen-kansallisteat-toinen-tasavalta",
+"date": "2026-12-16",
+"time": "18.30",
+"price": 52,
+"avail": "few",
+"url": "https://www.lippu.fi/event/toinen-tasavalta-suomen-kansallisteatteri-21645928/?affiliate=ADV&language=fi"
+},
+{
+"p": "svenska-teatern-anglagard",
+"date": "2026-12-16",
+"time": "18.30",
+"price": null,
+"avail": "many",
+"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12264/9192/"
+},
+{
+"p": "svenska-teatern-blaue-frau-anstaller",
+"date": "2026-12-16",
+"time": "19.00",
+"price": null,
+"avail": "many",
+"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9568/"
+},
+{
+"p": "helsingin-kaupungint-no-no",
+"date": "2026-12-16",
+"time": "19.30",
+"price": null,
+"avail": "sold",
+"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618751/?affiliate=HKK&language=fi"
 }
 ],
 "theatres": [
@@ -1186,7 +1090,8 @@
 {
 "name": "Teatteri Jurkka",
 "city": "Helsinki",
-"status": "ok"
+"status": "none",
+"note": "Ei näytöksiä tai ajat eivät vielä haettavissa"
 },
 {
 "name": "Teatteri Avoimet Ovet",
