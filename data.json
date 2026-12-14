@@ -1,8 +1,22 @@
 {
-"updated": "2026-12-13T20:28+02:00",
-"from": "2026-12-13",
-"to": "2026-12-19",
+"updated": "2026-12-14T21:59+02:00",
+"from": "2026-12-14",
+"to": "2026-12-20",
 "productions": {
+"suomen-kansallisteat-lady-t": {
+"theatre": "Suomen Kansallisteatteri",
+"city": "Helsinki",
+"stage": "Pieni näyttämö",
+"title": "Lady T",
+"genre": "Draama",
+"dur": 125,
+"inter": true,
+"lang": "suomi",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
+"desc": "Vaikuttava draama Britannian entisen pääministeri Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon hotellissa jouluna 2012. Esityksessä käsitellään poliittisten päätösten vaikutusta tavallisten ihmisten elämiin sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
+"dv": 2
+},
 "suomen-kansallisteat-lopetus": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
@@ -12,7 +26,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Kustannustoimittaja lähtee jäljittämään kadonnutta romaania kuolleen kirjailijan jäämistöstä, mikä kehittyy vuosia kestäväksi salapeliksi, joka kietoutuu historian trauman ja muistin ympärille. Esitys tutkii Nobel-palkitun Imre Kertészin teokseen perustuen muistia, trauman jälkiä ja Euroopan 20. vuosisadan katastrofeja.",
 "dv": 2
@@ -54,23 +68,9 @@
 "dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Tekstitys saatavilla englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
 "desc": "Esitys käsittelee Suomen ponnisteluita säilyttää demokratiaa Neuvostoliiton painostuksen ja sisäisten poliittisten ristiriitojen keskellä sodanjälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on tarina kansakunnasta, joka torjui itseensä kohdistuneet uhat ja rakensi samalla hyvinvointiyhteiskunnan.",
-"dv": 2
-},
-"suomen-kansallisteat-viidakon-villit-naiset": {
-"theatre": "Suomen Kansallisteatteri",
-"city": "Helsinki",
-"stage": "Suuri näyttämö",
-"title": "Viidakon villit naiset",
-"genre": "Komedia",
-"dur": 165,
-"inter": true,
-"lang": "suomi",
-"subs": null,
-"page": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset",
-"desc": "Kristian Smedsin uusi anarkistinen komedia, jossa kuusi suomalaista naista valitaan tosi-tv-tuotannon tähdiksi viidakkoon. Esitys yhdistää tosi-tv-teatteria, kilpailutehtäviä ja absurdia huumoria Keravalle rakennettuun teollisuushallin viidakkoon.",
 "dv": 2
 },
 "helsingin-kaupungint-liisa-pelimaassa": {
@@ -295,32 +295,18 @@
 "page": "https://www.jurkka.fi/kalenteri/",
 "desc": ""
 },
-"aleksanterin-teatter-kreivitar-amalien-draamakierros": {
+"aleksanterin-teatter-tatun-ja-patun-14-outoa-ongelmaa": {
 "theatre": "Aleksanterin teatteri",
 "city": "Helsinki",
 "stage": "Aleksanterin teatteri",
-"title": "Kreivitär Amalien draamakierros",
-"genre": "Draama",
-"dur": 75,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://www.aleksanterinteatteri.fi/naytelma/kreivitar-amalien-draamakierrokset/",
-"desc": "Yksittäinen näyttelijä esittää kreivitär Amalien roolia ja kierrättää yleisöä tunnin ajan Aleksanterin teatterissa kertoillen teatterin historiasta sekä kreivitären elämästä Saksassa, Venäjällä ja Suomessa. Esitykseen sisältyy myös laulantaa.",
-"dv": 2
-},
-"aleksanterin-teatter-luolamies": {
-"theatre": "Aleksanterin teatteri",
-"city": "Helsinki",
-"stage": "Aleksanterin teatteri",
-"title": "Luolamies",
-"genre": "Komedia",
+"title": "Tatun ja Patun 14 outoa ongelmaa",
+"genre": "Lapsille",
 "dur": null,
 "inter": null,
-"lang": "suomi",
+"lang": null,
 "subs": null,
-"page": "https://www.aleksanterinteatteri.fi/naytelma/luolamies/",
-"desc": "Martti Suosalon stand up -komedia, joka tutkii parisuhteen dynamiikkaa miehen ja naisen välillä humoristisesti ja hellyttävästi. Esitys herättää oivalluksia tyypillisistä parisuhteista ja sopii katsottavaksi sekä yksin että yhdessä.",
+"page": "https://www.aleksanterinteatteri.fi/naytelma/tatun-ja-patun-14-outoa-ongelmaa/",
+"desc": "Tatun ja Patun esitys tarjoaa hauska ja musiikin värittämä ratkaisuja arkisiin pieniin hankaluuksiin. Outolan veljesten nerokkaat ideat auttavat ratkaisemaan päivittäisiä ongelmia kuten kadonneet sukat, hämmentävä teippi ja muut seikat.",
 "dv": 2
 },
 "aleksanterin-teatter-greta-tuotanto-sorkka-svengaa": {
@@ -357,8 +343,8 @@
 "stage": "Aleksanterin teatteri",
 "title": "Sami Hedberg - Lupa Nauraa",
 "genre": "Komedia",
-"dur": null,
-"inter": null,
+"dur": 120,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/sami-hedberg-lupa-nauraa/",
@@ -368,7 +354,7 @@
 "suomen-komediateatte-huumorivekkulit-vauhdissa-revyy": {
 "theatre": "Suomen Komediateatteri",
 "city": "Helsinki",
-"stage": "Peacock-näyttämö",
+"stage": "Peacock",
 "title": "Huumorivekkulit vauhdissa -revyy",
 "genre": "Komedia",
 "dur": 120,
@@ -378,69 +364,9 @@
 "page": "https://suomenkomediateatteri.fi/esitykset/huumorivekkulit-vauhdissa-revyy/",
 "desc": "Suomen Komediateatterin syyskauden revyy, jossa kymmenhenkinen tähtikaarti ja revyyorkesteri esittävät hauskoja ja oivaltavia tilanteita tämän päivän elämästä. Esityksessä yhdistyvät komedia, tanssi ja musiikki, ja se käsittelee yhteiskunnallisia aiheita huumorin kautta.",
 "dv": 2
-},
-"suomen-komediateatte-kirjamessut-eli-haastattelu-joka-meni-pain-helvettia": {
-"theatre": "Suomen Komediateatteri",
-"city": "Helsinki",
-"stage": "Peacockissa Linnanmäellä",
-"title": "KIRJAMESSUT – Eli haastattelu, joka meni päin helvettiä",
-"genre": "Komedia",
-"dur": 80,
-"inter": false,
-"lang": "suomi",
-"subs": null,
-"page": "https://suomenkomediateatteri.fi/esitykset/kirjamessut-eli-haastattelu-joka-menee-pain-helvettia/",
-"desc": "Kahden hengen komedia, jossa kirjailijan haastattelu Kirjamessujen päälavalla menee täysin pieleen. Esitys on hervoton kannanotto kirjabisnekseen ja paljastumisen sekä häpeän teemoihin.",
-"dv": 2
-},
-"suomen-komediateatte-kaikki-aitini-kaikki-tyttareni": {
-"theatre": "Suomen Komediateatteri",
-"city": "Helsinki",
-"stage": "Peacock",
-"title": "Kaikki Äitini, Kaikki Tyttäreni",
-"genre": "Komedia",
-"dur": 150,
-"inter": true,
-"lang": "suomi",
-"subs": null,
-"page": "https://suomenkomediateatteri.fi/esitykset/kaikki-aitini-kaikki-tyttareni/",
-"desc": "Esitys käsittelee äitien ja tyttärien välisiä suhteita huumoristisesti ja lämpimästi, Kodin Kuvalehden lukijoiden kokemuksiin pohjautuen. Kolmen päähenkilön kautta esitetään perhesiteiden vahvuutta sekä arjen hassuja tilanteita.",
-"dv": 2
 }
 },
 "showings": [
-{
-"p": "aleksanterin-teatter-kreivitar-amalien-draamakierros",
-"date": "2026-12-13",
-"time": "12.00",
-"price": null,
-"avail": "few",
-"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2159"
-},
-{
-"p": "suomen-komediateatte-kirjamessut-eli-haastattelu-joka-meni-pain-helvettia",
-"date": "2026-12-13",
-"time": "14.00",
-"price": null,
-"avail": "unknown",
-"url": "https://www.lippu.fi/artist/suomen-komediateatteri/kirjamessut-eli-haastattelu-joka-meni-paein-helvettiae-3849291/"
-},
-{
-"p": "aleksanterin-teatter-luolamies",
-"date": "2026-12-13",
-"time": "16.00",
-"price": null,
-"avail": "few",
-"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2131"
-},
-{
-"p": "suomen-komediateatte-kaikki-aitini-kaikki-tyttareni",
-"date": "2026-12-13",
-"time": "18.00",
-"price": 42,
-"avail": "unknown",
-"url": "https://www.lippu.fi/artist/kaikki-aitini-kaikki-tyttareni/kaikki-aeitini-kaikki-tyttaereni-helsinki-3576430/"
-},
 {
 "p": "helsingin-kaupungint-julia",
 "date": "2026-12-14",
@@ -542,7 +468,7 @@
 "date": "2026-12-15",
 "time": "19.00",
 "price": null,
-"avail": "few",
+"avail": "sold",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9567/"
 },
 {
@@ -582,7 +508,7 @@
 "date": "2026-12-16",
 "time": "18.30",
 "price": null,
-"avail": "few",
+"avail": "sold",
 "url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462595/?affiliate=HKK&language=fi"
 },
 {
@@ -608,6 +534,14 @@
 "price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426654/?affiliate=HKK&language=fi"
+},
+{
+"p": "suomen-kansallisteat-lady-t",
+"date": "2026-12-16",
+"time": "18.30",
+"price": 49,
+"avail": "many",
+"url": "https://www.lippu.fi/event/lady-t-pieni-nayttamo-suomen-kansallisteatteri-22026003/?affiliate=ADV&language=fi"
 },
 {
 "p": "suomen-kansallisteat-toinen-tasavalta",
@@ -690,14 +624,6 @@
 "url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645858/?affiliate=ADV&language=fi"
 },
 {
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-12-17",
-"time": "18.30",
-"price": 48,
-"avail": "few",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645941/?affiliate=ADV&language=fi"
-},
-{
 "p": "svenska-teatern-anglagard",
 "date": "2026-12-17",
 "time": "18.30",
@@ -776,6 +702,14 @@
 "price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028605/?affiliate=HKK&language=fi"
+},
+{
+"p": "aleksanterin-teatter-tatun-ja-patun-14-outoa-ongelmaa",
+"date": "2026-12-19",
+"time": "12.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.aleksanterinteatteri.fi/naytelma/tatun-ja-patun-14-outoa-ongelmaa/"
 },
 {
 "p": "helsingin-kaupungint-de-obehoriga",
@@ -874,20 +808,36 @@
 "url": "https://www.lippu.fi/event/lopetus-suomen-kansallisteatteri-21645845/?affiliate=ADV&language=fi"
 },
 {
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-12-19",
-"time": "18.30",
-"price": 48,
-"avail": "many",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645942/?affiliate=ADV&language=fi"
-},
-{
 "p": "teatteri-jurkka-keuhkot",
 "date": "2026-12-19",
 "time": "19.00",
 "price": null,
 "avail": "sold",
 "url": "https://www.jurkka.fi/kalenteri/"
+},
+{
+"p": "aleksanterin-teatter-tatun-ja-patun-14-outoa-ongelmaa",
+"date": "2026-12-20",
+"time": "12.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.aleksanterinteatteri.fi/naytelma/tatun-ja-patun-14-outoa-ongelmaa/"
+},
+{
+"p": "aleksanterin-teatter-tatun-ja-patun-14-outoa-ongelmaa",
+"date": "2026-12-20",
+"time": "14.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.aleksanterinteatteri.fi/naytelma/tatun-ja-patun-14-outoa-ongelmaa/"
+},
+{
+"p": "aleksanterin-teatter-tatun-ja-patun-14-outoa-ongelmaa",
+"date": "2026-12-20",
+"time": "16.00",
+"price": null,
+"avail": "unknown",
+"url": "https://www.aleksanterinteatteri.fi/naytelma/tatun-ja-patun-14-outoa-ongelmaa/"
 }
 ],
 "theatres": [
