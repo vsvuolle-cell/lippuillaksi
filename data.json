@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T01:46+02:00",
+"updated": "2026-12-16T16:50+02:00",
 "from": "2026-12-16",
 "to": "2026-12-22",
 "productions": {
@@ -12,7 +12,7 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
 "desc": "Vaikuttava draama Britannian entisen pääministeri Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon hotellissa jouluna 2012. Esityksessä käsitellään poliittisten päätösten vaikutusta tavallisten ihmisten elämiin sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
 "dv": 2
@@ -26,7 +26,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Kustannustoimittaja lähtee jäljittämään kadonnutta romaania kuolleen kirjailijan jäämistöstä, mikä kehittyy vuosia kestäväksi salapeliksi, joka kietoutuu historian trauman ja muistin ympärille. Esitys tutkii Nobel-palkitun Imre Kertészin teokseen perustuen muistia, trauman jälkiä ja Euroopan 20. vuosisadan katastrofeja.",
 "dv": 2
@@ -68,7 +68,7 @@
 "dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys saatavilla englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
 "desc": "Esitys käsittelee Suomen ponnisteluita säilyttää demokratiaa Neuvostoliiton painostuksen ja sisäisten poliittisten ristiriitojen keskellä sodanjälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on tarina kansakunnasta, joka torjui itseensä kohdistuneet uhat ja rakensi samalla hyvinvointiyhteiskunnan.",
 "dv": 2
@@ -344,8 +344,9 @@
 "date": "2026-12-16",
 "time": "10.00",
 "price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028603/?affiliate=HKK&language=fi"
+"avail": "few",
+"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028603/?affiliate=HKK&language=fi",
+"seats": 4
 },
 {
 "p": "q-teatteri-aukeema-nayttamoessee",
