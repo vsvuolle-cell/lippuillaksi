@@ -1,22 +1,8 @@
 {
-"updated": "2026-12-16T16:50+02:00",
-"from": "2026-12-16",
-"to": "2026-12-22",
+"updated": "2026-12-17T12:29+02:00",
+"from": "2026-12-17",
+"to": "2026-12-23",
 "productions": {
-"suomen-kansallisteat-lady-t": {
-"theatre": "Suomen Kansallisteatteri",
-"city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "Lady T",
-"genre": "Draama",
-"dur": 125,
-"inter": true,
-"lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
-"page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
-"desc": "Vaikuttava draama Britannian entisen pääministeri Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon hotellissa jouluna 2012. Esityksessä käsitellään poliittisten päätösten vaikutusta tavallisten ihmisten elämiin sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
-"dv": 2
-},
 "suomen-kansallisteat-lopetus": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
@@ -26,7 +12,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "englanti ja suomi (Subtitle Mobile)",
+"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Kustannustoimittaja lähtee jäljittämään kadonnutta romaania kuolleen kirjailijan jäämistöstä, mikä kehittyy vuosia kestäväksi salapeliksi, joka kietoutuu historian trauman ja muistin ympärille. Esitys tutkii Nobel-palkitun Imre Kertészin teokseen perustuen muistia, trauman jälkiä ja Euroopan 20. vuosisadan katastrofeja.",
 "dv": 2
@@ -59,18 +45,18 @@
 "desc": "Aili Somersalon teokseen perustuva tarina, jossa yhdistyvät mielikuvitus ja teatterin taikaa. Esitys sopii yli 6-vuotiaille.",
 "dv": 2
 },
-"suomen-kansallisteat-toinen-tasavalta": {
+"suomen-kansallisteat-viidakon-villit-naiset": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
 "stage": "Suuri näyttämö",
-"title": "Toinen tasavalta",
-"genre": "Draama",
+"title": "Viidakon villit naiset",
+"genre": "Komedia",
 "dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
-"page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
-"desc": "Esitys käsittelee Suomen ponnisteluita säilyttää demokratiaa Neuvostoliiton painostuksen ja sisäisten poliittisten ristiriitojen keskellä sodanjälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on tarina kansakunnasta, joka torjui itseensä kohdistuneet uhat ja rakensi samalla hyvinvointiyhteiskunnan.",
+"subs": null,
+"page": "https://www.kansallisteatteri.fi/esitys/viidakon-villit-naiset",
+"desc": "Kristian Smedsin anarkistinen komedia, jossa kuusi suomalaista naista valitaan uuden tosi-tv-tuotannon tähdiksi viidakkoon sijoittuvan kilpailuun. Esitys yhdistää tosi-tv-teatteria, surrealistista huumoria ja energista viihdeteollisuuden parodiaa.",
 "dv": 2
 },
 "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille": {
@@ -87,34 +73,6 @@
 "desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja tontusta Villestä, joka päättää antaa Joulupukille lahjan joka päivä ennen joulua. Hauska seikkailu Korvatunturilla, jossa tempaukset tuovat joulumielen.",
 "dv": 2
 },
-"helsingin-kaupungint-liisa-pelimaassa": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Studio Pasila",
-"title": "Liisa pelimaassa",
-"genre": "Lapsille",
-"dur": 105,
-"inter": true,
-"lang": "suomi",
-"subs": "Viittomakielen tulkkaus saatavilla lauantaina 12.12. klo 12",
-"page": "https://hkt.fi/esitykset/liisa-pelimaassa/",
-"desc": "Modernin tulkinnan Lewis Carrollin klassikkosta, jossa sisarukset Liisa ja Leena joutuvat Wonderland-videopeliä pelaamaan. Pelimaailmassa he kohtaavat erilaisia hahmoja ja joustavat Herttakuningattaren hallitsemaan virtuaalitodellisuuteen.",
-"dv": 2
-},
-"helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Lilla Teatern",
-"title": "När Baba faller i poolen är kl. 23.47",
-"genre": "Draama",
-"dur": 80,
-"inter": false,
-"lang": "Ruotsi",
-"subs": "Suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksen kautta",
-"page": "https://hkt.fi/esitykset/nar-baba-faller-i-poolen-ar-kl-23-47/",
-"desc": "Näytelmä käsittelee tytären yritystä ymmärtää, mitä hänen isälleen Baballe tapahtui, kun tämä joutui yhteiskuntaan, johon ei kuulunut. Esitys käsittelee identiteettiä, yhteenkuulumista, häpeää ja työelämän murroksia.",
-"dv": 2
-},
 "helsingin-kaupungint-kotijoukot": {
 "theatre": "Helsingin Kaupunginteatteri",
 "city": "Helsinki",
@@ -127,34 +85,6 @@
 "subs": null,
 "page": "https://hkt.fi/esitykset/kotijoukot/",
 "desc": "Parisuhdekomedia, jossa utuapuna olevan Annan ja järkevän Mikon liittoa yritetään pelastaa eliittijoukkokouluttajien pariskuntaleirin avulla. Seurauksena on sekava ja hauska seikkailu, johon sekaantuu naapurit, äiti ja poliisi.",
-"dv": 2
-},
-"helsingin-kaupungint-nauravan-kulkurin-tarina": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Suuri näyttämö",
-"title": "Nauravan kulkurin tarina",
-"genre": "Musikaali",
-"dur": 180,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/",
-"desc": "Musiikkidraama Vesa-Matti Loirin elämästä, joka kertoo kuinka hän tuli koko Suomen kansan rakastamaksi taiteilijaksi. Esityksessä käsitellään Loirin taiteellisen uran taustalla ollutta intohimoa, henkistä kamppailua ja hintaa, jonka rehellisyydestään maksoi.",
-"dv": 2
-},
-"helsingin-kaupungint-no-no": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "no-no",
-"genre": "Ooppera ja tanssi",
-"dur": 75,
-"inter": false,
-"lang": "suomi",
-"subs": null,
-"page": "https://hkt.fi/esitykset/no-no-2/",
-"desc": "Kenneth Kvarnströmin klassikkoteos on intensiivinen nykytanssiteos, joka tasapainoilee äärimmäisen fyysisyyden ja sensuelliin runollisuuden välillä. Esitys avautuu liikerituaalina, joka puhuttelee sekä kehoa että sielua.",
 "dv": 2
 },
 "helsingin-kaupungint-elolliset": {
@@ -197,20 +127,6 @@
 "subs": "suomeksi ja ruotsiksi Subtitle Mobile -sovelluksen kautta",
 "page": "https://hkt.fi/esitykset/de-obehoriga/",
 "desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä, mikä herätää vanhoja naapuriristiriitoja ja kasvattaa pelkoja. Kun epäluulo ja ahdistus nousevat pintaan, näytelmä tutkii, kuinka helposti turvallisuuden tunne horjuu ja \"meistä\" tulee \"he\".",
-"dv": 2
-},
-"svenska-teatern-blaue-frau-anstaller": {
-"theatre": "Svenska Teatern",
-"city": "Helsinki",
-"stage": "NICKEN-scenen",
-"title": "Blaue Frau anställer",
-"genre": "Draama",
-"dur": 180,
-"inter": true,
-"lang": "ruotsi",
-"subs": "Englanti",
-"page": "https://svenskateatern.fi/repertoar/blaue-frau-anstaller/",
-"desc": "Spekulatiivinen dokumentaariteatteriesitys, joka tutkii työmarkkinajärjestelmää ja siihen liittyviä kysymyksiä palkkatyöstä ja sen merkityksestä. Esityksessä käytetään case-tutkimuksia ja haastatteluja tuodakseen esiin yli 340 000 työnhakijan päivittäisen todellisuuden.",
 "dv": 2
 },
 "svenska-teatern-pelle-svanslos": {
@@ -266,7 +182,7 @@
 "lang": null,
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
-"desc": ""
+"desc": "Esitys nimeltä Mitä tapahtui Oliverille? on Teatteri Jurkan ohjelmistossa. Esityksestä ei ole saatavilla yksityiskohtaisia tietoja."
 },
 "teatteri-jurkka-keuhkot": {
 "theatre": "Teatteri Jurkka",
@@ -279,21 +195,7 @@
 "lang": null,
 "subs": null,
 "page": "https://www.jurkka.fi/kalenteri/",
-"desc": ""
-},
-"aleksanterin-teatter-greta-tuotanto-sorkka-svengaa": {
-"theatre": "Aleksanterin teatteri",
-"city": "Helsinki",
-"stage": "Aleksanterin teatteri",
-"title": "Greta Tuotanto: Sörkka svengaa",
-"genre": "Musikaali",
-"dur": null,
-"inter": null,
-"lang": "suomi",
-"subs": null,
-"page": "https://www.aleksanterinteatteri.fi/naytelma/greta-tuotanto-sorkka-svengaa/",
-"desc": "Musiikkinäytelmä 1920-luvun Helsingistä kieltolain ajalta, jossa ravintola Paraatiisissa kohtaavat salakuljettajat, modernit jatsitytöt ja nuori Mika Waltari. Esityksessä kerrotaan tarinoita rakkaudesta, seikkailuista ja stadin slangin käytöstä.",
-"dv": 2
+"desc": "Esitys nimeltä Keuhkot on Teatteri Jurkan ohjelmistossa. Esityksestä ei ole saatavilla yksityiskohtaisia tietoja."
 },
 "aleksanterin-teatter-sami-hedberg-lupa-nauraa": {
 "theatre": "Aleksanterin teatteri",
@@ -339,111 +241,6 @@
 }
 },
 "showings": [
-{
-"p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
-"date": "2026-12-16",
-"time": "10.00",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028603/?affiliate=HKK&language=fi",
-"seats": 4
-},
-{
-"p": "q-teatteri-aukeema-nayttamoessee",
-"date": "2026-12-16",
-"time": "18.00",
-"price": null,
-"avail": "unknown",
-"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
-},
-{
-"p": "aleksanterin-teatter-greta-tuotanto-sorkka-svengaa",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "unknown",
-"url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2115"
-},
-{
-"p": "helsingin-kaupungint-kotijoukot",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462595/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-liisa-pelimaassa",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-liisa-pelimaassa-helsingin-kaupunginteatteri-studio-pasila-22030866/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-nar-baba-faller-i-poolen-ar-kl-23-47",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "many",
-"url": "https://www.lippu.fi/event/nar-baba-faller-i-poolen-ar-kl-23-47-helsingin-kaupunginteatteri-lilla-teatern-22019578/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426654/?affiliate=HKK&language=fi"
-},
-{
-"p": "suomen-kansallisteat-lady-t",
-"date": "2026-12-16",
-"time": "18.30",
-"price": 49,
-"avail": "many",
-"url": "https://www.lippu.fi/event/lady-t-pieni-nayttamo-suomen-kansallisteatteri-22026003/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-toinen-tasavalta",
-"date": "2026-12-16",
-"time": "18.30",
-"price": 52,
-"avail": "few",
-"url": "https://www.lippu.fi/event/toinen-tasavalta-suomen-kansallisteatteri-21645928/?affiliate=ADV&language=fi"
-},
-{
-"p": "svenska-teatern-anglagard",
-"date": "2026-12-16",
-"time": "18.30",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12264/9192/"
-},
-{
-"p": "svenska-teatern-blaue-frau-anstaller",
-"date": "2026-12-16",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12296/9568/"
-},
-{
-"p": "teatteri-jurkka-mita-tapahtui-oliverille",
-"date": "2026-12-16",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
-},
-{
-"p": "helsingin-kaupungint-no-no",
-"date": "2026-12-16",
-"time": "19.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618751/?affiliate=HKK&language=fi"
-},
 {
 "p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
 "date": "2026-12-17",
@@ -493,6 +290,14 @@
 "url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645858/?affiliate=ADV&language=fi"
 },
 {
+"p": "suomen-kansallisteat-viidakon-villit-naiset",
+"date": "2026-12-17",
+"time": "18.30",
+"price": 48,
+"avail": "few",
+"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645941/?affiliate=ADV&language=fi"
+},
+{
 "p": "svenska-teatern-anglagard",
 "date": "2026-12-17",
 "time": "18.30",
@@ -505,8 +310,8 @@
 "date": "2026-12-17",
 "time": "19.00",
 "price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
+"avail": "unknown",
+"url": "https://www.lippu.fi/event/teatteri-jurkka-mita-tapahtui-oliverille-teatteri-jurkka-21541949/?affiliate=ADV&language=fi"
 },
 {
 "p": "svenska-teatern-pelle-svanslos",
@@ -537,7 +342,7 @@
 "date": "2026-12-18",
 "time": "18.30",
 "price": null,
-"avail": "few",
+"avail": "sold",
 "url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985537/?affiliate=HKK&language=fi"
 },
 {
@@ -553,9 +358,9 @@
 "date": "2026-12-18",
 "time": "18.30",
 "price": 42,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650363/?affiliate=ADV&language=fi",
-"note": "Ensi-ilta"
+"avail": "sold",
+"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650364/?affiliate=ADV&language=fi",
+"note": "Kantaesitys 18.11.2026"
 },
 {
 "p": "teatteri-jurkka-mita-tapahtui-oliverille",
@@ -676,6 +481,14 @@
 "price": 49,
 "avail": "few",
 "url": "https://www.lippu.fi/event/lopetus-suomen-kansallisteatteri-21645845/?affiliate=ADV&language=fi"
+},
+{
+"p": "suomen-kansallisteat-viidakon-villit-naiset",
+"date": "2026-12-19",
+"time": "18.30",
+"price": 48,
+"avail": "many",
+"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645942/?affiliate=ADV&language=fi"
 },
 {
 "p": "teatteri-jurkka-keuhkot",
