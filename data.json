@@ -1,7 +1,7 @@
 {
-"updated": "2026-12-17T12:29+02:00",
-"from": "2026-12-17",
-"to": "2026-12-23",
+"updated": "2026-12-19T11:37+02:00",
+"from": "2026-12-19",
+"to": "2026-12-25",
 "productions": {
 "suomen-kansallisteat-lopetus": {
 "theatre": "Suomen Kansallisteatteri",
@@ -12,7 +12,7 @@
 "dur": 170,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lopetus",
 "desc": "Kustannustoimittaja lähtee jäljittämään kadonnutta romaania kuolleen kirjailijan jäämistöstä, mikä kehittyy vuosia kestäväksi salapeliksi, joka kietoutuu historian trauman ja muistin ympärille. Esitys tutkii Nobel-palkitun Imre Kertészin teokseen perustuen muistia, trauman jälkiä ja Euroopan 20. vuosisadan katastrofeja.",
 "dv": 2
@@ -73,6 +73,34 @@
 "desc": "Mauri Kunnaksen klassikkotarina Joulupukista ja tontusta Villestä, joka päättää antaa Joulupukille lahjan joka päivä ennen joulua. Hauska seikkailu Korvatunturilla, jossa tempaukset tuovat joulumielen.",
 "dv": 2
 },
+"helsingin-kaupungint-de-obehoriga": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Lilla Teatern",
+"title": "De obehöriga",
+"genre": "Draama",
+"dur": 145,
+"inter": true,
+"lang": "ruotsi",
+"subs": "suomeksi ja ruotsiksi Subtitle Mobile -sovelluksen kautta",
+"page": "https://hkt.fi/esitykset/de-obehoriga/",
+"desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä, mikä herätää vanhoja naapuriristiriitoja ja kasvattaa pelkoja. Kun epäluulo ja ahdistus nousevat pintaan, näytelmä tutkii, kuinka helposti turvallisuuden tunne horjuu ja \"meistä\" tulee \"he\".",
+"dv": 2
+},
+"helsingin-kaupungint-julia": {
+"theatre": "Helsingin Kaupunginteatteri",
+"city": "Helsinki",
+"stage": "Suuri näyttämö",
+"title": "& Julia",
+"genre": "Musikaali",
+"dur": 160,
+"inter": true,
+"lang": "suomi",
+"subs": "Tekstitys suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksella",
+"page": "https://hkt.fi/esitykset/julia/",
+"desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
+"dv": 2
+},
 "helsingin-kaupungint-kotijoukot": {
 "theatre": "Helsingin Kaupunginteatteri",
 "city": "Helsinki",
@@ -101,34 +129,6 @@
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta ja tutkii ihmisen kykyä pyyhkiä elollisia ja kokonaisia lajeja pois elävien kirjoista. Esitys tarkastelee imperialismin ja luonnonsuojelun historiaa sekä kysyy, mitkä meidän päivämme käsitykset voivat osoittautua tulevaisuudessa vääriksi.",
 "dv": 2
 },
-"helsingin-kaupungint-julia": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Suuri näyttämö",
-"title": "& Julia",
-"genre": "Musikaali",
-"dur": 160,
-"inter": true,
-"lang": "suomi",
-"subs": "Tekstitys suomeksi, ruotsiksi ja englanniksi Subtitle Mobile -sovelluksella",
-"page": "https://hkt.fi/esitykset/julia/",
-"desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
-"dv": 2
-},
-"helsingin-kaupungint-de-obehoriga": {
-"theatre": "Helsingin Kaupunginteatteri",
-"city": "Helsinki",
-"stage": "Lilla Teatern",
-"title": "De obehöriga",
-"genre": "Draama",
-"dur": 145,
-"inter": true,
-"lang": "ruotsi",
-"subs": "suomeksi ja ruotsiksi Subtitle Mobile -sovelluksen kautta",
-"page": "https://hkt.fi/esitykset/de-obehoriga/",
-"desc": "Töölön naapurit kokoontuvat keskustelemaan rappukäytävään ilmestyneistä asiattomista henkilöistä, mikä herätää vanhoja naapuriristiriitoja ja kasvattaa pelkoja. Kun epäluulo ja ahdistus nousevat pintaan, näytelmä tutkii, kuinka helposti turvallisuuden tunne horjuu ja \"meistä\" tulee \"he\".",
-"dv": 2
-},
 "svenska-teatern-pelle-svanslos": {
 "theatre": "Svenska Teatern",
 "city": "Helsinki",
@@ -141,34 +141,6 @@
 "subs": "Ruotsi, suomi",
 "page": "https://svenskateatern.fi/repertoar/pelle-svanslos/",
 "desc": "Pelle Svanslös ja hänen ystävänsä Bill ja Bull seikkailee värikkäässä seikkailussa, jossa kohtaa myös kilpailijan Måns-kissan. Esityksessä käsitellään ulkopuolisuuden ja oikeuden puolesta seisomisen teemoja laulun, naurun ja sydämen kera.",
-"dv": 2
-},
-"svenska-teatern-anglagard": {
-"theatre": "Svenska Teatern",
-"city": "Helsinki",
-"stage": "Stora scenen",
-"title": "Änglagård",
-"genre": "Musikaali",
-"dur": 180,
-"inter": true,
-"lang": "ruotsi",
-"subs": "Svenska, finska, engelska",
-"page": "https://svenskateatern.fi/repertoar/anglagard/",
-"desc": "Musikaali kertoo kahden kosmopoliittin, Fannyn ja Zachariaksen, odottamattomasta saapumisesta pienelle suomalaiselle maaseutukylään, mikä järkyttää paikallisten traditioita ja ennakkoluuloja. Esityksessä käsitellään ystävyyden, vapauteen ja glamuuriin, kun nämä kaksi muukalaismaista henkilöä tuovat muutosta kylän elämään.",
-"dv": 2
-},
-"q-teatteri-aukeema-nayttamoessee": {
-"theatre": "Q-teatteri",
-"city": "Helsinki",
-"stage": "Puoli-Q",
-"title": "Aukeema – näyttämöessee",
-"genre": "Draama",
-"dur": 80,
-"inter": false,
-"lang": "suomi",
-"subs": null,
-"page": "https://www.q-teatteri.fi/esitykset/aukeema---nayttamoessee",
-"desc": "Esitys tutkii näyttämön ja näyttelijän ruumiin mahdollisuuksia sekä siihen kohdistuvia odotuksia. Kolmen näyttelijän kautta se käsittelee läsnäoloa ja luopumista, jatkoen tutkimusta kroonisen kivun ja pystyvyyden teemoista.",
 "dv": 2
 },
 "teatteri-jurkka-mita-tapahtui-oliverille": {
@@ -203,8 +175,8 @@
 "stage": "Aleksanterin teatteri",
 "title": "Sami Hedberg - Lupa Nauraa",
 "genre": "Komedia",
-"dur": null,
-"inter": null,
+"dur": 120,
+"inter": true,
 "lang": "suomi",
 "subs": null,
 "page": "https://www.aleksanterinteatteri.fi/naytelma/sami-hedberg-lupa-nauraa/",
@@ -243,135 +215,6 @@
 "showings": [
 {
 "p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
-"date": "2026-12-17",
-"time": "10.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/helsingin-kaupunginteatteri-kaksitoista-lahjaa-joulupukille-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22028604/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-kotijoukot",
-"date": "2026-12-17",
-"time": "13.00",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/kotijoukot-helsingin-kaupunginteatteri-arena-nayttamo-21462596/?affiliate=HKK&language=fi"
-},
-{
-"p": "q-teatteri-aukeema-nayttamoessee",
-"date": "2026-12-17",
-"time": "18.00",
-"price": null,
-"avail": "unknown",
-"url": "https://www.tiketti.fi/aukeema-nayttamoessee-q-teatterin-vierailunayttamo-puoli-q-lippuja/121070"
-},
-{
-"p": "helsingin-kaupungint-elolliset",
-"date": "2026-12-17",
-"time": "18.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/elolliset-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22118833/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-julia",
-"date": "2026-12-17",
-"time": "18.30",
-"price": null,
-"avail": "few",
-"url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985500/?affiliate=HKK&language=fi"
-},
-{
-"p": "suomen-kansallisteat-mirdja",
-"date": "2026-12-17",
-"time": "18.30",
-"price": 49,
-"avail": "many",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645858/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-viidakon-villit-naiset",
-"date": "2026-12-17",
-"time": "18.30",
-"price": 48,
-"avail": "few",
-"url": "https://www.lippu.fi/event/viidakon-villit-naiset-suomen-kansallisteatteri-21645941/?affiliate=ADV&language=fi"
-},
-{
-"p": "svenska-teatern-anglagard",
-"date": "2026-12-17",
-"time": "18.30",
-"price": null,
-"avail": "few",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12264/9193/"
-},
-{
-"p": "teatteri-jurkka-mita-tapahtui-oliverille",
-"date": "2026-12-17",
-"time": "19.00",
-"price": null,
-"avail": "unknown",
-"url": "https://www.lippu.fi/event/teatteri-jurkka-mita-tapahtui-oliverille-teatteri-jurkka-21541949/?affiliate=ADV&language=fi"
-},
-{
-"p": "svenska-teatern-pelle-svanslos",
-"date": "2026-12-18",
-"time": "18.00",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12274/9283/"
-},
-{
-"p": "helsingin-kaupungint-de-obehoriga",
-"date": "2026-12-18",
-"time": "18.30",
-"price": null,
-"avail": "many",
-"url": "https://www.lippu.fi/event/de-obehoriga-helsingin-kaupunginteatteri-lilla-teatern-21462656/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-elolliset",
-"date": "2026-12-18",
-"time": "18.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/elolliset-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22118834/?affiliate=HKK&language=fi"
-},
-{
-"p": "helsingin-kaupungint-julia",
-"date": "2026-12-18",
-"time": "18.30",
-"price": null,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/julia-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-20985537/?affiliate=HKK&language=fi"
-},
-{
-"p": "suomen-kansallisteat-mirdja",
-"date": "2026-12-18",
-"time": "18.30",
-"price": 49,
-"avail": "many",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-mirdja-suomen-kansallisteatteri-21645859/?affiliate=ADV&language=fi"
-},
-{
-"p": "suomen-kansallisteat-taru-hohtavasta-helmesta",
-"date": "2026-12-18",
-"time": "18.30",
-"price": 42,
-"avail": "sold",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650364/?affiliate=ADV&language=fi",
-"note": "Kantaesitys 18.11.2026"
-},
-{
-"p": "teatteri-jurkka-mita-tapahtui-oliverille",
-"date": "2026-12-18",
-"time": "19.00",
-"price": null,
-"avail": "sold",
-"url": "https://www.jurkka.fi/kalenteri/"
-},
-{
-"p": "helsingin-kaupungint-kaksitoista-lahjaa-joulupukille",
 "date": "2026-12-19",
 "time": "10.00",
 "price": null,
@@ -383,7 +226,7 @@
 "date": "2026-12-19",
 "time": "12.00",
 "price": null,
-"avail": "many",
+"avail": "unknown",
 "url": "https://aleksanterinteatteri.lippu.fi/webshop/webticket/shop?event=2348"
 },
 {
@@ -415,8 +258,8 @@
 "date": "2026-12-19",
 "time": "13.00",
 "price": 42,
-"avail": "few",
-"url": "https://www.lippu.fi/event/suomen-kansallisteatteri-taru-hohtavasta-helmesta-suomen-kansallisteatteri-21650364/?affiliate=ADV&language=fi"
+"avail": "sold",
+"url": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta"
 },
 {
 "p": "suomen-komediateatte-huumorivekkulit-vauhdissa-revyy",
@@ -554,7 +397,8 @@
 {
 "name": "Q-teatteri",
 "city": "Helsinki",
-"status": "ok"
+"status": "none",
+"note": "Ei näytöksiä tai ajat eivät vielä haettavissa"
 },
 {
 "name": "Teatteri Jurkka",
