@@ -161,7 +161,7 @@
 "page": "https://hkt.fi/esitykset/julia/",
 "desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
 "dv": 2,
-"last": "2026-12-19"
+"last": "2026-12-31"
 },
 "/teatteri/helsingin-kaupunginteatteri/kotijoukot/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -189,9 +189,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/nauravan-kulkurin-tarina/",
-"desc": "Musiikkidraama Vesa-Matti Loirin elämästä, joka kertoo kuinka hän tuli koko Suomen kansan rakastamaksi taiteilijaksi. Esityksessä käsitellään Loirin taiteellisen uran taustalla ollutta intohimoa, henkistä kamppailua ja hintaa, jonka rehellisyydestään maksoi.",
+"desc": "Musiikkidraama Vesa-Matti Loirin elämästä, joka kertoo kuinka hänestä tuli koko Suomen kansan rakastama taiteilija. Esitys on koskettava ja runollinen ylistyslaulu taiteelle ja viihteelle, joka esittelee Loirin tunnetuimpia roolihahmo ja hänelle tärkeitä musiikkikappaleita.",
 "dv": 2,
-"last": "2026-12-16"
+"last": "2027-01-02"
 },
 "/teatteri/helsingin-kaupunginteatteri/elolliset/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -206,7 +206,7 @@
 "page": "https://hkt.fi/esitykset/elolliset/",
 "desc": "Näytelmä sukupuuton käsittämisen historiasta, joka seuraa stellerinmerilehmän luurangon historiaa museon vitriinien kautta ja tutkii ihmisen kykyä pyyhkiä elollisia ja kokonaisia lajeja pois elävien kirjoista. Esitys tarkastelee imperialismin ja luonnonsuojelun historiaa sekä kysyy, mitkä meidän päivämme käsitykset voivat osoittautua tulevaisuudessa vääriksi.",
 "dv": 2,
-"last": "2026-12-19"
+"last": "2026-12-30"
 },
 "/teatteri/helsingin-kaupunginteatteri/club-act-one/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -517,9 +517,9 @@
 "lang": "suomi",
 "subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
-"desc": "Vaikuttava draama Britannian entisen pääministeri Margaret Thatcherin ja alipalkatun hotellityöläisen Linda Elliotin kohtaamisesta Lontoon hotellissa jouluna 2012. Esityksessä käsitellään poliittisten päätösten vaikutusta tavallisten ihmisten elämiin sekä teemoja muistamisesta, unohtamisesta ja anteeksiantamisesta.",
+"desc": "Kahden naisen kohtaaminen Lontoon hotellissa: muistisairas entinen Britannian pääministeri Margaret Thatcher ja köyhä hotellityöntekijä Linda Elliot, jonka elämään Thatcherin politiikalla on ollut syvä vaikutus. Esityksessä käsitellään poliittisten päätösten seurauksia yksittäisille ihmisille.",
 "dv": 2,
-"last": "2026-12-16"
+"last": "2027-01-02"
 },
 "/teatteri/aleksanterin-teatteri/kreivitar-amalien-draamakierros/": {
 "theatre": "Aleksanterin teatteri",
@@ -1192,9 +1192,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://hkt.fi/esitykset/no-no-2/",
-"desc": "Kenneth Kvarnströmin klassikkoteos on intensiivinen nykytanssiteos, joka tasapainoilee äärimmäisen fyysisyyden ja sensuelliin runollisuuden välillä. Esitys avautuu liikerituaalina, joka puhuttelee sekä kehoa että sielua.",
+"desc": "Kenneth Kvarnströmin klassikkoteos on intensiivinen nykytanssin liikerituaali, joka tasapainottelee äärimmäisen fyysisyyden ja sensuelliin runollisuuden välillä. Teoksessa yhdistyvät vahva liikekieli, valosuunnittelu ja musiikki.",
 "dv": 2,
-"last": "2026-12-16"
+"last": "2026-12-29"
 },
 "/teatteri/svenska-teatern/onko-taalla-kuuma/": {
 "theatre": "Svenska Teatern",
@@ -1207,9 +1207,9 @@
 "lang": "ruotsi",
 "subs": null,
 "page": "https://svenskateatern.fi/repertoar/onko-taalla-kuuma/",
-"desc": "Anna Hultin esittää omakohtaisen monologin vaihdevuosista, joiden biologiaa ja historiaa hän käsittelee huumorin, tieteen ja Shakespearen avulla. Esitys on yhtä aikaa monologi ja manifest, joka valaisee vaihdevuosiin liittyviä kysymyksiä naisille ja miehille.",
+"desc": "Anna Hultinin kirjoittama ja esittämä monologi käsittelee vaihdevuosia naisille ja miehille. Esitys yhdistää henkilökohtaisia kokemuksia, tieteellistä tietoa ja huumoria vaihdevuosien biologiasta ja historiasta.",
 "dv": 2,
-"last": "2026-12-12"
+"last": "2026-12-30"
 },
 "/teatteri/svenska-teatern/blaue-frau-anstaller/": {
 "theatre": "Svenska Teatern",
@@ -1329,7 +1329,7 @@
 "page": "https://svenskateatern.fi/repertoar/pelle-svanslos/",
 "desc": "Pelle Svanslös ja hänen ystävänsä Bill ja Bull seikkailee värikkäässä seikkailussa, jossa kohtaa myös kilpailijan Måns-kissan. Esityksessä käsitellään ulkopuolisuuden ja oikeuden puolesta seisomisen teemoja laulun, naurun ja sydämen kera.",
 "dv": 2,
-"last": "2026-12-19"
+"last": "2026-12-30"
 },
 "/teatteri/zodiak-uuden-tanssin-keskus/imperial-stage/": {
 "theatre": "Zodiak – Uuden tanssin keskus",
