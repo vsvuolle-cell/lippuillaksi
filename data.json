@@ -1,20 +1,20 @@
 {
-"updated": "2026-12-27T12:41+02:00",
-"from": "2026-12-27",
-"to": "2027-01-02",
+"updated": "2026-12-28T14:23+02:00",
+"from": "2026-12-28",
+"to": "2027-01-03",
 "productions": {
-"suomen-kansallisteat-lady-t": {
+"suomen-kansallisteat-toinen-tasavalta": {
 "theatre": "Suomen Kansallisteatteri",
 "city": "Helsinki",
-"stage": "Pieni näyttämö",
-"title": "Lady T",
+"stage": "Suuri näyttämö",
+"title": "Toinen tasavalta",
 "genre": "Draama",
-"dur": 125,
+"dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
-"page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
-"desc": "Kahden naisen kohtaaminen Lontoon hotellissa: muistisairas entinen Britannian pääministeri Margaret Thatcher ja köyhä hotellityöntekijä Linda Elliot, jonka elämään Thatcherin politiikalla on ollut syvä vaikutus. Esityksessä käsitellään poliittisten päätösten seurauksia yksittäisille ihmisille.",
+"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
+"desc": "Esitys käsittelee Suomen pyrkimyksiä säilyttää demokratia Neuvostoliiton painostuksen ja sisäisten poliittisten konfliktien keskellä sodan jälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on valtiomies Urho Kekkonen ja hänen aikansa historian käännekohdissa.",
 "dv": 2
 },
 "helsingin-kaupungint-nauravan-kulkurin-tarina": {
@@ -104,18 +104,10 @@
 },
 "showings": [
 {
-"p": "svenska-teatern-pelle-svanslos",
-"date": "2026-12-28",
-"time": "13.00",
-"price": null,
-"avail": "many",
-"url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12274/9285/"
-},
-{
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2026-12-28",
 "time": "18.30",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426655/?affiliate=HKK&language=fi"
 },
@@ -123,7 +115,7 @@
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-28",
 "time": "19.30",
-"price": 45,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618752/?affiliate=HKK&language=fi"
 },
@@ -147,7 +139,7 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2026-12-29",
 "time": "18.30",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21426656/?affiliate=HKK&language=fi"
 },
@@ -155,7 +147,7 @@
 "p": "svenska-teatern-onko-taalla-kuuma",
 "date": "2026-12-29",
 "time": "19.00",
-"price": 15,
+"price": null,
 "avail": "many",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9407/"
 },
@@ -163,7 +155,7 @@
 "p": "helsingin-kaupungint-no-no",
 "date": "2026-12-29",
 "time": "19.30",
-"price": 45,
+"price": null,
 "avail": "sold",
 "url": "https://www.lippu.fi/event/no-no-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-21618753/?affiliate=HKK&language=fi"
 },
@@ -203,7 +195,7 @@
 "p": "svenska-teatern-onko-taalla-kuuma",
 "date": "2026-12-30",
 "time": "19.00",
-"price": 15,
+"price": null,
 "avail": "many",
 "url": "https://biljetter.svenskateatern.fi/sv/buyingflow/tickets/12280/9408/"
 },
@@ -219,7 +211,7 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2027-01-02",
 "time": "13.00",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22233944/?affiliate=HKK&language=fi"
 },
@@ -227,17 +219,17 @@
 "p": "helsingin-kaupungint-nauravan-kulkurin-tarina",
 "date": "2027-01-02",
 "time": "18.30",
-"price": 64,
+"price": null,
 "avail": "few",
 "url": "https://www.lippu.fi/event/nauravan-kulkurin-tarina-helsingin-kaupunginteatteri-suuri-nayttamo-ja-pieni-nayttamo-22233943/?affiliate=HKK&language=fi"
 },
 {
-"p": "suomen-kansallisteat-lady-t",
+"p": "suomen-kansallisteat-toinen-tasavalta",
 "date": "2027-01-02",
 "time": "18.30",
-"price": 49,
-"avail": "many",
-"url": "https://www.lippu.fi/event/lady-t-pieni-nayttamo-suomen-kansallisteatteri-22341701/?affiliate=ADV&language=fi"
+"price": 52,
+"avail": "few",
+"url": "https://www.lippu.fi/event/toinen-tasavalta-suomen-kansallisteatteri-22341849/?affiliate=ADV&language=fi"
 }
 ],
 "theatres": [
