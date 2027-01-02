@@ -53,11 +53,11 @@
 "dur": 165,
 "inter": true,
 "lang": "suomi",
-"subs": "Englanti ja suomi (Subtitle Mobile -sovellus)",
+"subs": "englanti ja suomi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/toinen-tasavalta",
 "desc": "Esitys käsittelee Suomen pyrkimyksiä säilyttää demokratia Neuvostoliiton painostuksen ja sisäisten poliittisten konfliktien keskellä sodan jälkeisistä vuosista neuvostoimperiumin romahdukseen. Keskiössä on valtiomies Urho Kekkonen ja hänen aikansa historian käännekohdissa.",
 "dv": 2,
-"last": "2027-01-02"
+"last": "2027-01-08"
 },
 "/teatteri/suomen-kansallisteatteri/viidakon-villit-naiset/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -161,7 +161,7 @@
 "page": "https://hkt.fi/esitykset/julia/",
 "desc": "& Julia on Shakespearen kuuluisan rakkaustarinan uusi tulkinta, jossa Julia ottaa elämänsä omiin käsiinsä Romeon jälkeen. Musikaali yhdistää 90- ja 2000-luvun alun suurimpia hittejä dramaattiseen ja humoristiseen seikkailuun.",
 "dv": 2,
-"last": "2026-12-31"
+"last": "2027-01-08"
 },
 "/teatteri/helsingin-kaupunginteatteri/kotijoukot/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -515,11 +515,11 @@
 "dur": 125,
 "inter": true,
 "lang": "suomi",
-"subs": "Tekstitys englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
+"subs": "Englanniksi ja suomeksi (Subtitle Mobile -sovellus)",
 "page": "https://www.kansallisteatteri.fi/esitys/lady-t-0",
-"desc": "Kahden naisen kohtaaminen Lontoon hotellissa: muistisairas entinen Britannian pääministeri Margaret Thatcher ja köyhä hotellityöntekijä Linda Elliot, jonka elämään Thatcherin politiikalla on ollut syvä vaikutus. Esityksessä käsitellään poliittisten päätösten seurauksia yksittäisille ihmisille.",
+"desc": "Margaret Thatcher, muistisairauden kuluttama entinen pääministeri, tapaa Lontoon hotellissa Linda Elliotia, köyhää pätkätyöläistä, jonka elämään Thatcherin politiikka on vaikuttanut järisyttävästi. Kahden naisen kohtaamisesta syntyy vaikuttava teos poliittisten päätösten henkilökohtaisista seurauksista.",
 "dv": 2,
-"last": "2027-01-02"
+"last": "2027-01-08"
 },
 "/teatteri/aleksanterin-teatteri/kreivitar-amalien-draamakierros/": {
 "theatre": "Aleksanterin teatteri",
@@ -1132,9 +1132,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/taru-hohtavasta-helmesta",
-"desc": "Aili Somersalon teokseen perustuva tarina, jossa yhdistyvät mielikuvitus ja teatterin taikaa. Esitys sopii yli 6-vuotiaille.",
+"desc": "Aili Somersalon rakastetusta satuklassikosta Mestaritontun seikkailuista tehty teatteriadaptaatio, jossa ikivanha Mestaritonttu lähtee seikkailulle hohtavan helmen kanssa ja kohtaa matkallaan Sammaleisen sekä pelastavat kuninkaallisia vangikseen joutaneita. Esitys yhdistää suomalaisia kansantaruja ja satujen taikamaailmaa jännittävänä mutta lämminhenkisenä teatterin seikkailuna.",
 "dv": 2,
-"last": "2026-12-19"
+"last": "2027-01-04"
 },
 "/teatteri/helsingin-kaupunginteatteri/alfred-backa-svenskfinlands-sista-satiriker/": {
 "theatre": "Helsingin Kaupunginteatteri",
@@ -1252,9 +1252,9 @@
 "lang": "suomi",
 "subs": null,
 "page": "https://www.kansallisteatteri.fi/esitys/mirdja",
-"desc": "L. Onervan kirjoittama esitys seuraa päähenkilö Mirdjaa hänen etsiessään rakkutta ja taiteellista ilmaisua. Esitys tutkii taiteen ja rakkauden merkitystä ihmisen elämässä.",
+"desc": "Musiikkinäytelmä L. Onervan klassikkuromaanista, joka seuraa Mirdjan elämää vapauden, rakkauden ja taiteen etsijänä. Esitys käsittelee naisen hahmoa, joka pyrkii paetessaan yhteiskunnan konventioita ja etsien omaa taiteilijaidentiteettiään.",
 "dv": 2,
-"last": "2026-12-19"
+"last": "2027-01-05"
 },
 "/teatteri/suomen-kansallisteatteri/starman/": {
 "theatre": "Suomen Kansallisteatteri",
@@ -1763,5 +1763,20 @@
 "desc": "Tatun ja Patun esitys tarjoaa hauska ja musiikin värittämä ratkaisuja arkisiin pieniin hankaluuksiin. Outolan veljesten nerokkaat ideat auttavat ratkaisemaan päivittäisiä ongelmia kuten kadonneet sukat, hämmentävä teippi ja muut seikat.",
 "dv": 2,
 "last": "2026-12-20"
+},
+"/teatteri/aleksanterin-teatteri/pykalan-spex-2026-se-katajaan-kapsahtaa/": {
+"theatre": "Aleksanterin teatteri",
+"city": "Helsinki",
+"stage": "Aleksanterin teatteri",
+"title": "Pykälän Spex 2026: Se katajaan kapsahtaa",
+"genre": "Komedia",
+"dur": null,
+"inter": null,
+"lang": "suomi",
+"subs": null,
+"page": "https://www.aleksanterinteatteri.fi/naytelma/pykalan-spex-2026-se-katajaan-kapsahtaa/",
+"desc": "Kolme pikkurikollista suunnittelee keikan Linnan juhlissa pääministerin kassakaapin tyhjentämiseksi, mutta kun saaliiksi tarttuu odotettua enemmän ja pääministerin tytär sotkeutuu kuvioihin, alkaa kiivas takaa-ajo.",
+"dv": 2,
+"last": "2027-01-08"
 }
 }
